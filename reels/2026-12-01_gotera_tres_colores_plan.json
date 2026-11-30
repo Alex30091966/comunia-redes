@@ -1,0 +1,139 @@
+{
+ "estilo": "cine",
+ "acento": "#22D3EE",
+ "acento2": "#6366F1",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "media": "media/1.mp4",
+   "kicker": "Comunidad de vecinos",
+   "titulo": "Una gotera. / *Tres colores.*",
+   "ui": {
+    "tipo": "toast",
+    "color": "rojo",
+    "titulo": "Nueva avería",
+    "texto": "Gotera · Portal"
+   }
+  },
+  {
+   "dur": 6.0,
+   "media": "media/2.mp4",
+   "kicker": "23:10",
+   "titulo": "El vecino avisa / por *WhatsApp.*",
+   "ui": {
+    "tipo": "chat",
+    "mensajes": [
+     {
+      "de": "vecino",
+      "texto": "Cae agua del techo del portal 💧"
+     },
+     {
+      "de": "agente",
+      "texto": "Gracias. ¿Cerca de la puerta o del ascensor?"
+     },
+     {
+      "de": "vecino",
+      "texto": "Al lado del ascensor"
+     },
+     {
+      "de": "agente",
+      "texto": "Apuntado. Aviso a la empresa que toca."
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.6,
+   "media": "media/3.mp4",
+   "kicker": "Rojo",
+   "titulo": "Te sale / *en rojo.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Averías · Portal",
+    "filas": [
+     {
+      "texto": "Gotera en el portal",
+      "estado": "rojo",
+      "animar": true,
+      "etiqueta": "Sin gestionar"
+     },
+     {
+      "texto": "Luz escalera B",
+      "estado": "verde",
+      "etiqueta": "Resuelta"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "media": "media/4.mp4",
+   "kicker": "Amarillo",
+   "titulo": "El agente / llama a / *la empresa.*",
+   "ui": {
+    "tipo": "flujo",
+    "nodos": [
+     "Vecino",
+     "Agente IA",
+     "Fontanería"
+    ],
+    "llamada": "Llamando a Fontanería…",
+    "hecho": "Empresa avisada"
+   }
+  },
+  {
+   "dur": 5.4,
+   "media": "media/5.mp4",
+   "kicker": "Verde",
+   "titulo": "Arreglada. / *En verde.*",
+   "ui": {
+    "tipo": "semaforo",
+    "titulo": "Gotera · Portal",
+    "filas": [
+     {
+      "texto": "Sin gestionar",
+      "estado": "rojo",
+      "cuando": "23:10"
+     },
+     {
+      "texto": "Empresa avisada",
+      "estado": "ambar",
+      "cuando": "23:11"
+     },
+     {
+      "texto": "Resuelta",
+      "estado": "verde",
+      "cuando": "Mañana"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.4,
+   "media": "media/6.mp4",
+   "kicker": "Y tú",
+   "titulo": "Lo ves todo / *de un vistazo.*",
+   "ui": {
+    "tipo": "tachado",
+    "antes": "Llamadas a medianoche",
+    "despues": "Un color en el panel"
+   }
+  },
+  {
+   "dur": 4.2,
+   "outro": {
+    "tagline": "Cada avería, en su color.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "kicker": "AVERÍAS",
+  "lineas": [
+   "Una gotera",
+   "*tres*",
+   "colores"
+  ],
+  "media": "media/portada.jpg"
+ }
+}
