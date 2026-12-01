@@ -1,0 +1,92 @@
+{
+ "estilo": "claro",
+ "acento": "#DC2626",
+ "acento2": "#F59E0B",
+ "mus": "lofi",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "Nochebuena",
+   "titulo": "Tu teléfono, / *en silencio.*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Todo en orden",
+    "texto": "Ningún aviso urgente",
+    "color": "verde"
+   }
+  },
+  {
+   "dur": 5.4,
+   "kicker": "Si algo pasa",
+   "titulo": "El agente / *apunta el aviso.*",
+   "ui": {
+    "tipo": "chat",
+    "cabecera": "ComunIA · Avisos",
+    "mensajes": [
+     {
+      "de": "vecino",
+      "texto": "La puerta del portal no cierra"
+     },
+     {
+      "de": "agente",
+      "texto": "Gracias. ¿No cierra o no abre con llave?"
+     },
+     {
+      "de": "vecino",
+      "texto": "No cierra"
+     },
+     {
+      "de": "agente",
+      "texto": "Apuntado. Aviso al cerrajero."
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Y llama",
+   "titulo": "A quien / *toca.*",
+   "ui": {
+    "tipo": "flujo",
+    "nodos": [
+     "Vecino",
+     "Agente IA",
+     "Cerrajero"
+    ],
+    "llamada": "Llamando al cerrajero…",
+    "hecho": "Cerrajero avisado"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Día 26",
+   "titulo": "Tú lo ves / *al volver.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Incidencias",
+    "filas": [
+     {
+      "texto": "Puerta del portal",
+      "estado": "rojo",
+      "animar": true
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "Feliz Navidad de parte de ComunIA.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "FELIZ NAVIDAD",
+  "lineas": [
+   "Nochebuena",
+   "*en silencio*"
+  ]
+ }
+}

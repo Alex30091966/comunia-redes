@@ -1,0 +1,101 @@
+{
+ "estilo": "partido",
+ "acento": "#A78BFA",
+ "acento2": "#F472B6",
+ "mus": "house",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "Junta de diciembre",
+   "titulo": "Presupuesto / *2027.* / Sin papeles.",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Junta ordinaria",
+    "texto": "Jueves 18 · 19:00 · Portal",
+    "color": "verde"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Paso 1",
+   "titulo": "La convocatoria / *sale del panel.*",
+   "ui": {
+    "tipo": "email",
+    "de": "Administración de fincas",
+    "asunto": "Convocatoria · Junta ordinaria",
+    "lineas": [
+     "Orden del día:",
+     "1. Cuentas de 2026",
+     "2. Presupuesto de 2027",
+     "3. Ruegos y preguntas"
+    ]
+   }
+  },
+  {
+   "dur": 5.4,
+   "kicker": "Paso 2",
+   "titulo": "Se vota y / *la mayoría / se calcula sola.*",
+   "ui": {
+    "tipo": "votacion",
+    "pregunta": "Presupuesto 2027",
+    "opciones": [
+     {
+      "texto": "A favor",
+      "pct": 68
+     },
+     {
+      "texto": "En contra",
+      "pct": 22
+     },
+     {
+      "texto": "Abstención",
+      "pct": 10
+     }
+    ],
+    "mayoria": 50,
+    "resultado": "Aprobado"
+   }
+  },
+  {
+   "dur": 4.6,
+   "kicker": "Paso 3",
+   "titulo": "Firma / *en la tablet.*",
+   "ui": {
+    "tipo": "firma",
+    "nombre": "Marta Puig",
+    "texto": "Presidenta de la comunidad"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Paso 4",
+   "titulo": "El acta, / *en PDF / al momento.*",
+   "ui": {
+    "tipo": "documento",
+    "titulo": "Acta · Junta ordinaria",
+    "lineas": [
+     "Asistentes y representados",
+     "Cuentas 2026: aprobadas",
+     "Presupuesto 2027: aprobado"
+    ],
+    "sello": "PDF"
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "De la convocatoria al acta, sin papeles.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "JUNTA DE DICIEMBRE",
+  "lineas": [
+   "Presupuesto",
+   "*2027*",
+   "sin papeles"
+  ]
+ }
+}

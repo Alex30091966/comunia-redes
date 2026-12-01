@@ -1,0 +1,88 @@
+{
+ "estilo": "vidrio",
+ "acento": "#2DD4BF",
+ "acento2": "#22C55E",
+ "mus": "pluck",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "Antes y ahora",
+   "titulo": "¿Tu móvil / *en Navidad?*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "3 llamadas perdidas",
+    "texto": "Vecina · Portal 2",
+    "color": "rojo"
+   }
+  },
+  {
+   "dur": 5.6,
+   "kicker": "Ahora",
+   "titulo": "La llamada / *la coge el agente.*",
+   "ui": {
+    "tipo": "llamada",
+    "quien": "Vecina · Portal 2",
+    "frases": [
+     "Se ha parado el ascensor",
+     "Estamos en la 3ª planta",
+     "Vale, gracias"
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Y avisa",
+   "titulo": "A la empresa / *de ascensores.*",
+   "ui": {
+    "tipo": "flujo",
+    "nodos": [
+     "Vecina",
+     "Agente IA",
+     "Ascensores"
+    ],
+    "llamada": "Llamando a ascensores…",
+    "hecho": "Empresa avisada"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Por la noche",
+   "titulo": "Tú solo lees / *el resumen.*",
+   "ui": {
+    "tipo": "email",
+    "de": "ComunIA",
+    "asunto": "Tu resumen de hoy",
+    "lineas": [
+     "1 avería nueva · Ascensor portal 2",
+     "Empresa avisada",
+     "Nada urgente pendiente"
+    ]
+   }
+  },
+  {
+   "dur": 4.4,
+   "kicker": "La diferencia",
+   "titulo": "Navidad / *de verdad.*",
+   "ui": {
+    "tipo": "tachado",
+    "antes": "Contestar en la cena",
+    "despues": "Leer el resumen"
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "Felices fiestas. Los avisos, en orden.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "ANTES Y AHORA",
+  "lineas": [
+   "¿Tu móvil",
+   "*en Navidad?*"
+  ]
+ }
+}

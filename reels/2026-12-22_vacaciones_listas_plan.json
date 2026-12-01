@@ -1,0 +1,115 @@
+{
+ "estilo": "cine",
+ "acento": "#F59E0B",
+ "acento2": "#EF4444",
+ "mus": "tech",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "Vacaciones de Navidad",
+   "titulo": "Te vas. / *¿Quién atiende / a los vecinos?*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Despacho cerrado",
+    "texto": "Del 24 de diciembre al 6 de enero",
+    "color": "ambar"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Paso 1",
+   "titulo": "Proveedores / *con oficio / y teléfono.*",
+   "ui": {
+    "tipo": "lista",
+    "titulo": "Proveedores",
+    "items": [
+     "Fontanero",
+     "Electricista",
+     "Ascensores",
+     "Calderas"
+    ]
+   }
+  },
+  {
+   "dur": 5.4,
+   "kicker": "Paso 2",
+   "titulo": "El agente / *atiende y avisa.*",
+   "ui": {
+    "tipo": "chat",
+    "cabecera": "ComunIA · Avisos",
+    "mensajes": [
+     {
+      "de": "vecino",
+      "texto": "Gotea el techo del garaje"
+     },
+     {
+      "de": "agente",
+      "texto": "¿Cerca de qué plaza?"
+     },
+     {
+      "de": "vecino",
+      "texto": "La 14"
+     },
+     {
+      "de": "agente",
+      "texto": "Apuntado. Aviso al fontanero."
+     }
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Paso 3",
+   "titulo": "Un email / *al día, / y listo.*",
+   "ui": {
+    "tipo": "email",
+    "de": "ComunIA",
+    "asunto": "Tu resumen de hoy",
+    "lineas": [
+     "Gotera garaje · plaza 14",
+     "Fontanero avisado",
+     "Sin más avisos"
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "A la vuelta",
+   "titulo": "Todo / *en verde.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Avisos de las fiestas",
+    "filas": [
+     {
+      "texto": "Gotera garaje",
+      "estado": "verde"
+     },
+     {
+      "texto": "Luz del portal",
+      "estado": "verde"
+     },
+     {
+      "texto": "Puerta del patio",
+      "estado": "verde"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "Vacaciones de verdad. Vecinos atendidos.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "VACACIONES",
+  "lineas": [
+   "Te vas.",
+   "*¿Quién",
+   "atiende?*"
+  ]
+ }
+}

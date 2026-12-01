@@ -1,0 +1,110 @@
+{
+ "estilo": "vidrio",
+ "acento": "#FBBF24",
+ "acento2": "#FB7185",
+ "mus": "tech",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "Puente de diciembre",
+   "titulo": "Despacho / cerrado. / *Vecinos, no.*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Nuevo aviso",
+    "texto": "Sábado 23:40 · Escalera B",
+    "color": "ambar"
+   }
+  },
+  {
+   "dur": 5.6,
+   "kicker": "Sábado noche",
+   "titulo": "El vecino / *escribe por WhatsApp.*",
+   "ui": {
+    "tipo": "chat",
+    "cabecera": "ComunIA · Avisos",
+    "mensajes": [
+     {
+      "de": "vecino",
+      "texto": "No hay luz en la escalera B 💡"
+     },
+     {
+      "de": "agente",
+      "texto": "Gracias. ¿En todas las plantas?"
+     },
+     {
+      "de": "vecino",
+      "texto": "De la 2ª para arriba"
+     },
+     {
+      "de": "agente",
+      "texto": "Apuntado. Aviso al electricista."
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Sin llamarte a ti",
+   "titulo": "El agente avisa / *al electricista.*",
+   "ui": {
+    "tipo": "flujo",
+    "nodos": [
+     "Vecino",
+     "Agente IA",
+     "Electricista"
+    ],
+    "llamada": "Llamando al electricista…",
+    "hecho": "Electricista avisado"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Martes, 9:00",
+   "titulo": "Vuelves y / *lo ves todo / en el panel.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Avisos del puente",
+    "filas": [
+     {
+      "texto": "Luz escalera B",
+      "estado": "verde"
+     },
+     {
+      "texto": "Puerta del garaje",
+      "estado": "ambar"
+     },
+     {
+      "texto": "Humedad en el trastero",
+      "estado": "verde"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.4,
+   "kicker": "Lo que te ahorras",
+   "titulo": "Menos mensajes, / *más puente.*",
+   "ui": {
+    "tipo": "tachado",
+    "antes": "Leer 4 días de WhatsApps",
+    "despues": "Mirar el panel"
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "Tú descansas. Tus comunidades, atendidas.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "PUENTE DE DICIEMBRE",
+  "lineas": [
+   "Despacho",
+   "*cerrado.*",
+   "Vecinos, no."
+  ]
+ }
+}

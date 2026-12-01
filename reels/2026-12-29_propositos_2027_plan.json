@@ -1,0 +1,112 @@
+{
+ "estilo": "editorial",
+ "acento": "#FACC15",
+ "acento2": "#FB923C",
+ "mus": "house",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "Administradores de fincas",
+   "titulo": "Propósitos / *2027.*",
+   "ui": {
+    "tipo": "lista",
+    "titulo": "Para 2027",
+    "items": [
+     "Menos llamadas",
+     "Morosos claros",
+     "Juntas sin papel",
+     "Nada se olvida"
+    ]
+   }
+  },
+  {
+   "dur": 5.2,
+   "kicker": "Propósito 1",
+   "titulo": "Que no te / *llamen / de noche.*",
+   "ui": {
+    "tipo": "llamada",
+    "quien": "Vecina · Ático 1ª",
+    "frases": [
+     "Sale agua de la bajante",
+     "En el patio de luces",
+     "Perfecto, gracias"
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Propósito 2",
+   "titulo": "Saber quién / *debe, / de un vistazo.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Vecinos",
+    "filas": [
+     {
+      "texto": "Joan · 1º 1ª",
+      "estado": "verde",
+      "etiqueta": "Al corriente"
+     },
+     {
+      "texto": "Laura · 2º 2ª",
+      "estado": "rojo",
+      "etiqueta": "Debe"
+     },
+     {
+      "texto": "Pere · 3º 1ª",
+      "estado": "verde",
+      "etiqueta": "Al corriente"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Propósito 3",
+   "titulo": "Actas / *sin papel.*",
+   "ui": {
+    "tipo": "documento",
+    "titulo": "Acta · Junta",
+    "lineas": [
+     "Votación con mayoría calculada",
+     "Firmas en tablet",
+     "Enviada desde el panel"
+    ],
+    "sello": "PDF"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Propósito 4",
+   "titulo": "Que nada / *se olvide.*",
+   "ui": {
+    "tipo": "calendario",
+    "dia": "Lunes 4 ene",
+    "eventos": [
+     {
+      "hora": "9:30",
+      "texto": "Revisar obligaciones"
+     },
+     {
+      "hora": "11:00",
+      "texto": "Junta Diputació 210"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "Empieza 2027 con ComunIA.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "ADMINISTRADORES",
+  "lineas": [
+   "Propósitos",
+   "*2027*"
+  ]
+ }
+}

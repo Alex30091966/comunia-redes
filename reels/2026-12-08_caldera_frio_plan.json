@@ -1,0 +1,107 @@
+{
+ "estilo": "editorial",
+ "acento": "#C6F432",
+ "acento2": "#34D399",
+ "mus": "pluck",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "Festivo y con frío",
+   "titulo": "Primer frío. / *Caldera / parada.*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Nueva avería",
+    "texto": "Calefacción · Sala de calderas",
+    "color": "rojo"
+   }
+  },
+  {
+   "dur": 5.6,
+   "kicker": "8:05 de la mañana",
+   "titulo": "El agente / *pregunta lo / que falta.*",
+   "ui": {
+    "tipo": "chat",
+    "cabecera": "ComunIA · Averías",
+    "mensajes": [
+     {
+      "de": "vecino",
+      "texto": "No funciona la calefacción 🥶"
+     },
+     {
+      "de": "agente",
+      "texto": "¿En toda la casa o en un radiador?"
+     },
+     {
+      "de": "vecino",
+      "texto": "En toda la casa"
+     },
+     {
+      "de": "agente",
+      "texto": "Es de la caldera común. Aviso a la empresa."
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Aunque sea festivo",
+   "titulo": "Llama a la / *empresa / de calderas.*",
+   "ui": {
+    "tipo": "flujo",
+    "nodos": [
+     "Vecino",
+     "Agente IA",
+     "Calderas"
+    ],
+    "llamada": "Llamando a la empresa de calderas…",
+    "hecho": "Empresa avisada"
+   }
+  },
+  {
+   "dur": 5.2,
+   "kicker": "En tu panel",
+   "titulo": "De rojo / *a verde.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Incidencias",
+    "filas": [
+     {
+      "texto": "Calefacción · Sala de calderas",
+      "estado": "rojo",
+      "animar": true
+     },
+     {
+      "texto": "Luz del portal",
+      "estado": "verde"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.4,
+   "kicker": "¿Y si es un radiador?",
+   "titulo": "Dentro de casa, / *su seguro.*",
+   "ui": {
+    "tipo": "tachado",
+    "antes": "Llamar a la empresa",
+    "despues": "Lo lleva su seguro"
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "Haga el frío que haga, avisos en orden.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "8 DE DICIEMBRE",
+  "lineas": [
+   "Caldera",
+   "*parada*",
+   "en festivo"
+  ]
+ }
+}

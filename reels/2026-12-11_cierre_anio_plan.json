@@ -1,0 +1,122 @@
+{
+ "estilo": "claro",
+ "acento": "#2563EB",
+ "acento2": "#06B6D4",
+ "mus": "lofi",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "Cierre de año",
+   "titulo": "20 días / *para el 31.* / ¿Qué vence?",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Obligación cerca",
+    "texto": "Seguro · Mallorca 12",
+    "color": "ambar"
+   }
+  },
+  {
+   "dur": 5.2,
+   "kicker": "Obligaciones",
+   "titulo": "Cada comunidad, / *con su semáforo.*",
+   "ui": {
+    "tipo": "semaforo",
+    "titulo": "Obligaciones",
+    "filas": [
+     {
+      "texto": "Seguro del edificio",
+      "estado": "ambar",
+      "cuando": "en 12 días"
+     },
+     {
+      "texto": "Revisión ascensor",
+      "estado": "verde",
+      "cuando": "marzo"
+     },
+     {
+      "texto": "Inspección técnica",
+      "estado": "rojo",
+      "cuando": "vencida"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.6,
+   "kicker": "Se lee de un vistazo",
+   "titulo": "Tres colores, / *cero sustos.*",
+   "ui": {
+    "tipo": "pasos",
+    "pasos": [
+     "Verde: al día",
+     "Amarillo: se acerca",
+     "Rojo: vencida"
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Todo en su sitio",
+   "titulo": "Seguro y papeles, / *en la ficha.*",
+   "ui": {
+    "tipo": "ficha",
+    "nombre": "Comunidad Mallorca 12",
+    "direccion": "C/ Mallorca 12 · Barcelona",
+    "pestanas": [
+     "Datos",
+     "Edificio",
+     "Seguro",
+     "Documentos"
+    ],
+    "filas": [
+     {
+      "k": "Póliza",
+      "v": "Vence el 23/12"
+     },
+     {
+      "k": "Ascensor",
+      "v": "Revisado"
+     },
+     {
+      "k": "Documentos",
+      "v": "8 archivos"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Y a la agenda",
+   "titulo": "La tarea, / *con día y hora.*",
+   "ui": {
+    "tipo": "calendario",
+    "dia": "Lunes 21 dic",
+    "eventos": [
+     {
+      "hora": "10:00",
+      "texto": "Renovar póliza Mallorca 12"
+     },
+     {
+      "hora": "12:30",
+      "texto": "Pedir presupuesto inspección"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "Cierra el año sin sustos.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "CIERRE DE AÑO",
+  "lineas": [
+   "¿Qué vence",
+   "*antes del 31?*"
+  ]
+ }
+}
