@@ -1869,16 +1869,16 @@
     "portada": "reels/2026-12-04_puente_diciembre_portada.png",
     "plan": "reels/2026-12-04_puente_diciembre_plan.json"
    },
-   "aprobado": false,
+   "aprobado": true,
    "metricool": {
-    "id": 448963048,
+    "id": 448965561,
     "uuid": "8732664683924442287",
     "programado": "2026-12-04T10:30 Europe/Madrid",
     "redes": [
      "instagram",
      "facebook"
     ],
-    "draft": true,
+    "draft": false,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=8732664683924442287"
    }
   },
@@ -1900,16 +1900,16 @@
     "portada": "reels/2026-12-08_caldera_frio_portada.png",
     "plan": "reels/2026-12-08_caldera_frio_plan.json"
    },
-   "aprobado": false,
+   "aprobado": true,
    "metricool": {
-    "id": 448963177,
+    "id": 448965966,
     "uuid": "-2026034865842533467",
     "programado": "2026-12-08T10:30 Europe/Madrid",
     "redes": [
      "instagram",
      "facebook"
     ],
-    "draft": true,
+    "draft": false,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=-2026034865842533467"
    }
   },
@@ -1931,16 +1931,16 @@
     "portada": "reels/2026-12-11_cierre_anio_portada.png",
     "plan": "reels/2026-12-11_cierre_anio_plan.json"
    },
-   "aprobado": false,
+   "aprobado": true,
    "metricool": {
-    "id": 448963196,
+    "id": 448965976,
     "uuid": "-3956071128310659709",
     "programado": "2026-12-11T10:30 Europe/Madrid",
     "redes": [
      "instagram",
      "facebook"
     ],
-    "draft": true,
+    "draft": false,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=-3956071128310659709"
    }
   },
@@ -1962,16 +1962,16 @@
     "portada": "reels/2026-12-15_junta_presupuesto_portada.png",
     "plan": "reels/2026-12-15_junta_presupuesto_plan.json"
    },
-   "aprobado": false,
+   "aprobado": true,
    "metricool": {
-    "id": 448963469,
+    "id": 448966002,
     "uuid": "5970391258080953704",
     "programado": "2026-12-15T10:30 Europe/Madrid",
     "redes": [
      "instagram",
      "facebook"
     ],
-    "draft": true,
+    "draft": false,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=5970391258080953704"
    }
   },
@@ -1993,16 +1993,16 @@
     "portada": "reels/2026-12-18_movil_navidad_portada.png",
     "plan": "reels/2026-12-18_movil_navidad_plan.json"
    },
-   "aprobado": false,
+   "aprobado": true,
    "metricool": {
-    "id": 448963488,
+    "id": 448966016,
     "uuid": "-3652684037941014914",
     "programado": "2026-12-18T10:30 Europe/Madrid",
     "redes": [
      "instagram",
      "facebook"
     ],
-    "draft": true,
+    "draft": false,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=-3652684037941014914"
    }
   },
@@ -2024,16 +2024,16 @@
     "portada": "reels/2026-12-22_vacaciones_listas_portada.png",
     "plan": "reels/2026-12-22_vacaciones_listas_plan.json"
    },
-   "aprobado": false,
+   "aprobado": true,
    "metricool": {
-    "id": 448963510,
+    "id": 448966025,
     "uuid": "8930244423739264186",
     "programado": "2026-12-22T10:30 Europe/Madrid",
     "redes": [
      "instagram",
      "facebook"
     ],
-    "draft": true,
+    "draft": false,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=8930244423739264186"
    }
   },
@@ -2055,16 +2055,16 @@
     "portada": "reels/2026-12-25_nochebuena_portada.png",
     "plan": "reels/2026-12-25_nochebuena_plan.json"
    },
-   "aprobado": false,
+   "aprobado": true,
    "metricool": {
-    "id": 448963529,
+    "id": 448966037,
     "uuid": "1345939290540163489",
     "programado": "2026-12-25T10:30 Europe/Madrid",
     "redes": [
      "instagram",
      "facebook"
     ],
-    "draft": true,
+    "draft": false,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=1345939290540163489"
    }
   },
@@ -2086,16 +2086,16 @@
     "portada": "reels/2026-12-29_propositos_2027_portada.png",
     "plan": "reels/2026-12-29_propositos_2027_plan.json"
    },
-   "aprobado": false,
+   "aprobado": true,
    "metricool": {
-    "id": 448963553,
+    "id": 448966052,
     "uuid": "3814246263020931173",
     "programado": "2026-12-29T10:30 Europe/Madrid",
     "redes": [
      "instagram",
      "facebook"
     ],
-    "draft": true,
+    "draft": false,
     "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=3814246263020931173"
    }
   }
