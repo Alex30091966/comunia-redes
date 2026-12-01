@@ -1863,7 +1863,9 @@
       "sha256": "2b58fa60266ef1134467760ac948ce3848fd0f8ad33e83cfe4109fd8b2fb908a",
       "ruta": "posts/2026-12-02_buscador_vecinos.png",
       "hora": "18:00",
-      "aprobado": false
+      "aprobado": true,
+      "metricool_id": 449893668,
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=-2617844097016968340"
     }
   ],
   "nota_registro": "Registro unificado el 2026-11-30 con las entradas de todas las ramas claude/project-thread-*."
