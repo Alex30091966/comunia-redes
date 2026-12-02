@@ -1,0 +1,58 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:SG;src:url(../plantilla/public/space-grotesk-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:In;src:url(../plantilla/public/inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:In;src:url(../plantilla/public/inter-latin-800-normal.woff2);font-weight:800}
+:root{--a:#FBBF24;--b:#FB7185}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:#140B0A;font-family:In;color:#fff;position:relative}
+.o1{position:absolute;width:900px;height:900px;border-radius:50%;left:-260px;top:-240px;background:radial-gradient(circle,rgba(251,191,36,.42),transparent 65%);filter:blur(30px)}
+.o2{position:absolute;width:1000px;height:1000px;border-radius:50%;right:-380px;top:180px;background:radial-gradient(circle,rgba(251,113,133,.38),transparent 65%);filter:blur(30px)}
+.o3{position:absolute;width:800px;height:800px;border-radius:50%;left:120px;bottom:-520px;background:radial-gradient(circle,rgba(234,88,12,.28),transparent 65%);filter:blur(40px)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(255,255,255,.04) 1.5px,transparent 1.5px);background-size:72px 72px;mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.4) 55%,transparent 75%)}
+.grain{position:absolute;inset:0;background:url(../plantilla/public/grano1.png);opacity:.18;mix-blend-mode:overlay}
+.fade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 0%,transparent 45%,rgba(20,11,10,.9) 63%,#140B0A 100%)}
+.top{position:absolute;top:64px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:SG;font-size:44px;letter-spacing:-1px}
+.logo b{background:linear-gradient(92deg,var(--a),var(--b));-webkit-background-clip:text;color:transparent}
+.pill{font-size:21px;letter-spacing:4px;text-transform:uppercase;padding:12px 22px;border-radius:999px;background:rgba(30,14,12,.55);border:1.5px solid rgba(255,255,255,.18);backdrop-filter:blur(18px)}
+.card{position:absolute;top:200px;left:72px;right:72px;padding:28px 30px;border-radius:34px;background:rgba(30,14,12,.6);border:1.5px solid rgba(255,255,255,.14);backdrop-filter:blur(22px) saturate(140%);box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.12)}
+.search{display:flex;align-items:center;gap:18px;padding:20px 24px;border-radius:22px;background:rgba(255,255,255,.07);border:2px solid rgba(251,191,36,.55);box-shadow:0 0 0 6px rgba(251,191,36,.12)}
+.lupa{width:34px;height:34px;flex:none}
+.q{font-size:32px;font-weight:800;flex:1}
+.cur{display:inline-block;width:3px;height:34px;background:var(--a);vertical-align:-6px;margin-left:4px}
+.hint{font-size:19px;color:rgba(255,255,255,.5)}
+.chips{display:flex;gap:10px;margin:18px 0 8px}
+.chip{font-size:19px;font-weight:600;padding:8px 16px;border-radius:999px;color:rgba(255,255,255,.75);border:1.5px solid rgba(255,255,255,.18)}
+.chip.on{color:#2A1206;background:linear-gradient(92deg,var(--a),var(--b));border-color:transparent;font-weight:800}
+.res{display:flex;align-items:center;gap:20px;padding:20px 6px 4px;border-top:1.5px solid rgba(255,255,255,.08);margin-top:12px}
+.av{width:68px;height:68px;border-radius:50%;display:grid;place-items:center;font-family:SG;font-size:28px;color:#2A1206;background:linear-gradient(135deg,var(--a),var(--b));flex:none}
+.n{font-size:30px;font-weight:800;flex:1}.n small{display:block;font-size:21px;font-weight:600;color:rgba(255,255,255,.6);margin-top:5px}
+.n mark{background:rgba(251,191,36,.28);color:#fff;border-radius:6px;padding:0 4px}
+.tag{font-size:19px;font-weight:800;padding:8px 15px;border-radius:999px;color:#BBF7D0;background:rgba(34,197,94,.14);border:1.5px solid rgba(34,197,94,.35)}
+.toast{position:absolute;top:548px;right:90px;display:flex;align-items:center;gap:14px;padding:18px 26px;border-radius:22px;background:#fff;color:#1a0f0c;font-size:26px;font-weight:800;box-shadow:0 20px 50px rgba(0,0,0,.45);transform:rotate(-1.5deg)}
+.toast .ic{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:20px;background:linear-gradient(135deg,var(--a),var(--b))}
+.txt{position:absolute;left:72px;right:72px;bottom:150px}
+.kick{font-size:22px;letter-spacing:5px;color:var(--a);margin-bottom:20px;text-transform:uppercase}
+h1{font-family:SG;font-size:92px;line-height:1;letter-spacing:-3px;text-shadow:0 6px 30px rgba(0,0,0,.45)}
+h1 i{font-style:normal;background:linear-gradient(92deg,var(--a),var(--b));-webkit-background-clip:text;color:transparent}
+.sub{font-size:30px;line-height:1.4;color:rgba(255,255,255,.8);margin-top:26px;max-width:920px}
+.foot{position:absolute;left:72px;right:72px;bottom:64px;display:flex;justify-content:space-between;font-size:22px;color:rgba(255,255,255,.55);border-top:1.5px solid rgba(255,255,255,.12);padding-top:22px}
+</style></head><body>
+<div class="o1"></div><div class="o2"></div><div class="o3"></div><div class="grid"></div><div class="grain"></div><div class="fade"></div>
+<div class="top"><div class="logo">Comun<b>IA</b></div><div class="pill">¿Sabías que…?</div></div>
+<div class="card">
+ <div class="search">
+  <svg class="lupa" viewBox="0 0 24 24" fill="none" stroke="#FBBF24" stroke-width="2.6" stroke-linecap="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5 21 21"/></svg>
+  <div class="q">612 4…<span class="cur"></span></div><div class="hint">Buscar vecino</div>
+ </div>
+ <div class="chips"><span class="chip">Nombre</span><span class="chip on">Teléfono</span><span class="chip">Email</span><span class="chip">DNI</span></div>
+ <div class="res"><div class="av">MR</div><div class="n">Marta Ruiz · 3º B<small>Olivos 12 · <mark>612 4</mark>8 90 37</small></div><span class="tag">Al corriente</span></div>
+</div>
+<div class="toast"><div class="ic">✓</div>1 vecino encontrado</div>
+<div class="txt">
+ <div class="kick">Resumen · Buscador de vecinos</div>
+ <h1>¿Te llama<br>un número?<br><i>Sabes quién es.</i></h1>
+ <div class="sub">Busca al vecino por nombre, teléfono, email o DNI desde el Resumen. Y ves al momento de qué piso es y si está al corriente.</div>
+</div>
+<div class="foot"><span>Resumen · ComunIA</span><span>@comunia.cat</span></div>
+</body></html>
