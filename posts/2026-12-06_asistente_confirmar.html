@@ -1,0 +1,65 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:SG;src:url(../plantilla/public/space-grotesk-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:In;src:url(../plantilla/public/inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:In;src:url(../plantilla/public/inter-latin-800-normal.woff2);font-weight:800}
+:root{--a:#A78BFA;--b:#22D3EE}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:#0A0D1A;font-family:In;color:#fff;position:relative}
+.o1{position:absolute;width:900px;height:900px;border-radius:50%;right:-300px;top:-260px;background:radial-gradient(circle,rgba(167,139,250,.36),transparent 65%);filter:blur(30px)}
+.o2{position:absolute;width:1000px;height:1000px;border-radius:50%;left:-420px;top:220px;background:radial-gradient(circle,rgba(34,211,238,.26),transparent 65%);filter:blur(30px)}
+.o3{position:absolute;width:800px;height:800px;border-radius:50%;right:60px;bottom:-520px;background:radial-gradient(circle,rgba(99,102,241,.24),transparent 65%);filter:blur(40px)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(255,255,255,.04) 1.5px,transparent 1.5px);background-size:72px 72px;mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.4) 55%,transparent 75%)}
+.grain{position:absolute;inset:0;background:url(../plantilla/public/grano1.png);opacity:.18;mix-blend-mode:overlay}
+.fade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 0%,transparent 45%,rgba(10,13,26,.9) 63%,#0A0D1A 100%)}
+.top{position:absolute;top:64px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:SG;font-size:44px;letter-spacing:-1px}
+.logo b{background:linear-gradient(92deg,var(--a),var(--b));-webkit-background-clip:text;color:transparent}
+.pill{font-size:21px;letter-spacing:4px;text-transform:uppercase;padding:12px 22px;border-radius:999px;background:rgba(16,20,40,.55);border:1.5px solid rgba(255,255,255,.18);backdrop-filter:blur(18px)}
+.card{position:absolute;top:190px;left:72px;right:72px;padding:26px 30px 18px;border-radius:34px;background:rgba(16,20,40,.6);border:1.5px solid rgba(255,255,255,.14);backdrop-filter:blur(22px) saturate(140%);box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.12)}
+.hd{display:flex;justify-content:space-between;align-items:center;font-size:22px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.6);padding-bottom:12px}
+.hd span:last-child{letter-spacing:0;text-transform:none;font-weight:600}
+.row{display:flex;align-items:center;gap:20px;padding:15px 6px;border-top:1.5px solid rgba(255,255,255,.08)}
+.ic{width:58px;height:58px;border-radius:18px;display:grid;place-items:center;font-size:28px;background:rgba(255,255,255,.08);border:1.5px solid rgba(255,255,255,.12);flex:none}
+.n{font-size:28px;font-weight:800;flex:1}.n small{display:block;font-size:20px;font-weight:600;color:rgba(255,255,255,.55);margin-top:4px}
+.tel{font-size:22px;font-weight:600;color:rgba(255,255,255,.7)}
+.row.on{background:linear-gradient(92deg,rgba(253,186,116,.16),rgba(244,114,182,.12));border-radius:20px;border-top-color:transparent;padding-left:14px;padding-right:14px;margin:0 -8px}
+.row.on .ic{background:linear-gradient(135deg,var(--a),var(--b));border-color:transparent}
+.call{font-size:19px;font-weight:800;padding:8px 15px;border-radius:999px;color:#2A0B1A;background:linear-gradient(92deg,var(--a),var(--b))}
+.toast{position:absolute;top:700px;right:86px;display:flex;align-items:center;gap:14px;padding:18px 26px;border-radius:22px;background:#fff;color:#0B1430;font-size:25px;font-weight:800;box-shadow:0 20px 50px rgba(0,0,0,.45);transform:rotate(-1.5deg)}
+.toast .ic2{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:20px;background:linear-gradient(135deg,var(--a),var(--b))}
+.txt{position:absolute;left:72px;right:72px;bottom:150px}
+.kick{font-size:22px;letter-spacing:5px;color:var(--a);margin-bottom:20px;text-transform:uppercase}
+h1{font-family:SG;font-size:88px;line-height:1;letter-spacing:-3px;text-shadow:0 6px 30px rgba(0,0,0,.45)}
+h1 i{font-style:normal;background:linear-gradient(92deg,var(--a),var(--b));-webkit-background-clip:text;color:transparent}
+.sub{font-size:30px;line-height:1.4;color:rgba(255,255,255,.8);margin-top:26px;max-width:930px}
+.foot{position:absolute;left:72px;right:72px;bottom:64px;display:flex;justify-content:space-between;font-size:22px;color:rgba(255,255,255,.55);border-top:1.5px solid rgba(255,255,255,.12);padding-top:22px}
+
+.msg{font-size:26px;font-weight:600;line-height:1.35;padding:16px 22px;border-radius:22px;max-width:760px;margin:10px 0}
+.me{margin-left:auto;background:linear-gradient(92deg,rgba(167,139,250,.30),rgba(34,211,238,.22));border:1.5px solid rgba(255,255,255,.14);border-bottom-right-radius:6px}
+.ai{background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.12);border-bottom-left-radius:6px}
+.ai b{display:block;font-size:19px;letter-spacing:3px;text-transform:uppercase;color:var(--b);margin-bottom:8px}
+.prev{margin-top:12px;padding:14px 18px;border-radius:16px;background:rgba(10,13,26,.55);border:1.5px dashed rgba(255,255,255,.22);font-size:24px}
+.btns{display:flex;gap:14px;margin-top:16px}
+.bt{font-size:23px;font-weight:800;padding:12px 26px;border-radius:999px}
+.ok{color:#140B2A;background:linear-gradient(92deg,var(--a),var(--b));box-shadow:0 0 0 6px rgba(167,139,250,.18)}
+.no{color:rgba(255,255,255,.7);border:1.5px solid rgba(255,255,255,.22)}
+.toast{top:742px}
+</style></head><body>
+<div class="o1"></div><div class="o2"></div><div class="o3"></div><div class="grid"></div><div class="grain"></div><div class="fade"></div>
+<div class="top"><div class="logo">Comun<b>IA</b></div><div class="pill">Paso a paso</div></div>
+<div class="card">
+ <div class="hd"><span>Asistente</span><span>🎙️ Escrito o hablado</span></div>
+ <div class="msg me">Apúntame la junta de Olivos 12 el jueves a las 19:00</div>
+ <div class="msg ai"><b>Esto es lo que voy a hacer</b>Crear una cita en la agenda:
+  <div class="prev">📅 Junta · Olivos 12 · Jueves, 19:00</div>
+  <div class="btns"><span class="bt ok">Confirmar</span><span class="bt no">Cancelar</span></div>
+ </div>
+</div>
+<div class="toast"><div class="ic2">✓</div>Nada se hace sin tu ok</div>
+<div class="txt">
+ <div class="kick">1 Lo pides · 2 Lo ves · 3 Confirmas</div>
+ <h1>La IA propone.<br><i>Tú confirmas.</i></h1>
+ <div class="sub">El Asistente de ComunIA te enseña lo que va a hacer y espera. Solo lo hace cuando pulsas Confirmar.</div>
+</div>
+<div class="foot"><span>Asistente · ComunIA</span><span>@comunia.cat</span></div>
+</body></html>
