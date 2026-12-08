@@ -1965,7 +1965,11 @@
         "posts/2026-12-09_firma_tablet.html"
       ],
       "hora": "18:00",
-      "aprobado": false
+      "aprobado": false,
+      "metricool_id": 459652391,
+      "uuid": "-7971308921046938160",
+      "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=-7971308921046938160",
+      "draft": true
     }
   ],
   "nota_registro": "Registro unificado el 2026-11-30 con las entradas de todas las ramas claude/project-thread-*."
