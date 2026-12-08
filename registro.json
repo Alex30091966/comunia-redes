@@ -1950,6 +1950,22 @@
       "sha256": "21953739952e1f0eb134b1ca29114cc3978a5ea0074d7c98c0777284b5bfae59",
       "ruta": "posts/2026-12-08_obligaciones_amarillo.png",
       "aprobado": false
+    },
+    {
+      "fecha": "2026-12-09",
+      "tipo": "post",
+      "tema": "Asambleas: cada vecino firma en la tablet y el acta sale en PDF sola",
+      "angulo": "¿sabías que…?",
+      "colores": "índigo/rosa",
+      "gancho": "Se firma en la tablet. Sin hoja de papel.",
+      "pexels_ids": [],
+      "sha256": "a637743fdbbe13e179f98088267d467f589972ffa4602a152ba3289888e54887",
+      "rutas": [
+        "posts/2026-12-09_firma_tablet.png",
+        "posts/2026-12-09_firma_tablet.html"
+      ],
+      "hora": "18:00",
+      "aprobado": false
     }
   ],
   "nota_registro": "Registro unificado el 2026-11-30 con las entradas de todas las ramas claude/project-thread-*."
