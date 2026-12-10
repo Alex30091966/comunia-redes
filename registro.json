@@ -2006,7 +2006,10 @@
    ],
    "hora": "18:00",
    "aprobado": false,
-   "draft": true
+   "draft": true,
+   "metricool_id": 462767198,
+   "uuid": "6064383200659459861",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=6064383200659459861"
   }
  ],
  "nota_registro": "Registro unificado el 2026-11-30 con las entradas de todas las ramas claude/project-thread-*."
