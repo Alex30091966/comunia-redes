@@ -2030,6 +2030,23 @@
    "metricool_id": 464447130,
    "uuid": "1943165738094317448",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=1943165738094317448"
+  },
+  {
+   "fecha": "2026-12-13",
+   "tipo": "post",
+   "tema": "Asambleas: votación con mayorías calculadas solas (avisa si no se alcanza)",
+   "angulo": "problema → solución",
+   "colores": "azul/fucsia",
+   "gancho": "¿Sale o no sale? Lo sabes al votar.",
+   "pexels_ids": [],
+   "sha256": "f91f0cee12b61e601ce0c79770b023bfb51141efab4759303f811cee0ee918e2",
+   "rutas": [
+    "posts/2026-12-13_mayorias_al_votar.png",
+    "posts/2026-12-13_mayorias_al_votar.html"
+   ],
+   "hora": "18:00",
+   "aprobado": false,
+   "draft": true
   }
  ],
  "nota_registro": "Registro unificado el 2026-11-30 con las entradas de todas las ramas claude/project-thread-*."

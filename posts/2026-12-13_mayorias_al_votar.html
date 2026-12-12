@@ -1,0 +1,72 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:SG;src:url(../plantilla/public/space-grotesk-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:In;src:url(../plantilla/public/inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:In;src:url(../plantilla/public/inter-latin-800-normal.woff2);font-weight:800}
+:root{--a:#3B82F6;--b:#D946EF}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:#0A0D1A;font-family:In;color:#fff;position:relative}
+.o1{position:absolute;width:900px;height:900px;border-radius:50%;right:-300px;top:-260px;background:radial-gradient(circle,rgba(59,130,246,.32),transparent 65%);filter:blur(30px)}
+.o2{position:absolute;width:1000px;height:1000px;border-radius:50%;left:-420px;top:220px;background:radial-gradient(circle,rgba(217,70,239,.18),transparent 65%);filter:blur(30px)}
+.o3{position:absolute;width:800px;height:800px;border-radius:50%;right:60px;bottom:-520px;background:radial-gradient(circle,rgba(129,140,248,.14),transparent 65%);filter:blur(40px)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(255,255,255,.04) 1.5px,transparent 1.5px);background-size:72px 72px;mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.4) 55%,transparent 75%)}
+.grain{position:absolute;inset:0;background:url(../plantilla/public/grano1.png);opacity:.18;mix-blend-mode:overlay}
+.fade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 0%,transparent 45%,rgba(10,13,26,.9) 63%,#0A0D1A 100%)}
+.top{position:absolute;top:64px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:SG;font-size:44px;letter-spacing:-1px}
+.logo b{background:linear-gradient(92deg,var(--a),var(--b));-webkit-background-clip:text;color:transparent}
+.pill{font-size:21px;letter-spacing:4px;text-transform:uppercase;padding:12px 22px;border-radius:999px;background:rgba(16,20,40,.55);border:1.5px solid rgba(255,255,255,.18);backdrop-filter:blur(18px)}
+.card{position:absolute;top:190px;left:72px;right:72px;padding:26px 30px 28px;border-radius:34px;background:rgba(16,20,40,.6);border:1.5px solid rgba(255,255,255,.14);backdrop-filter:blur(22px) saturate(140%);box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.12)}
+.hd{display:flex;justify-content:space-between;align-items:center;font-size:22px;font-weight:800;letter-spacing:3px;text-transform:uppercase;color:rgba(255,255,255,.6);padding-bottom:16px;border-bottom:1.5px solid rgba(255,255,255,.08);margin-bottom:22px}
+.hd span:last-child{letter-spacing:0;text-transform:none;font-weight:600}
+.msg{max-width:78%;padding:18px 24px;border-radius:24px;font-size:27px;font-weight:600;line-height:1.35;margin-bottom:16px}
+.in{background:rgba(255,255,255,.09);border:1.5px solid rgba(255,255,255,.12);border-bottom-left-radius:8px}
+.in small,.out small{display:block;font-size:19px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:6px}
+.out{margin-left:auto;background:linear-gradient(135deg,rgba(56,189,248,.22),rgba(251,113,133,.16));border:1.5px solid rgba(56,189,248,.45);border-bottom-right-radius:8px}
+.out b{color:#7DD3FC}
+.toast{position:absolute;top:668px;right:86px;display:flex;align-items:center;gap:14px;padding:18px 26px;border-radius:22px;background:#fff;color:#0B1430;font-size:25px;font-weight:800;box-shadow:0 20px 50px rgba(0,0,0,.45);transform:rotate(-1.5deg)}
+.toast .ic2{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;color:#fff;font-size:20px;background:linear-gradient(135deg,var(--a),var(--b))}
+.txt{position:absolute;left:72px;right:72px;bottom:150px}
+.ba{display:flex;gap:16px;margin-bottom:24px}
+.ba span{font-size:22px;font-weight:800;padding:10px 16px;border-radius:12px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.14)}
+.ba .x{color:rgba(255,255,255,.55);text-decoration:line-through}
+.ba b{color:var(--a)}
+h1{font-family:SG;font-size:92px;line-height:1;letter-spacing:-3px;text-shadow:0 6px 30px rgba(0,0,0,.45)}
+h1 i{font-style:normal;background:linear-gradient(92deg,var(--a),var(--b));-webkit-background-clip:text;color:transparent}
+.sub{font-size:30px;line-height:1.4;color:rgba(255,255,255,.8);margin-top:26px;max-width:930px}
+.foot{position:absolute;left:72px;right:72px;bottom:64px;display:flex;justify-content:space-between;font-size:22px;color:rgba(255,255,255,.55);border-top:1.5px solid rgba(255,255,255,.12);padding-top:22px}
+
+.pt{padding:18px 0 20px;border-bottom:1.5px solid rgba(255,255,255,.08)}
+.pt:last-child{border-bottom:0;padding-bottom:4px}
+.pt .q{display:flex;justify-content:space-between;align-items:center;font-size:27px;font-weight:800;margin-bottom:14px}
+.pt .q small{font-size:19px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.5);display:block;margin-bottom:4px}
+.bar{height:16px;border-radius:999px;background:rgba(255,255,255,.08);overflow:hidden;display:flex}
+.bar .si{background:linear-gradient(90deg,var(--a),var(--b))}
+.bar .no{background:rgba(255,255,255,.28)}
+.leg{display:flex;gap:22px;font-size:21px;font-weight:600;color:rgba(255,255,255,.6);margin-top:10px}
+.tag{font-size:21px;font-weight:800;padding:8px 16px;border-radius:999px;white-space:nowrap}
+.ok{background:rgba(34,197,94,.16);color:#86EFAC;border:1.5px solid rgba(34,197,94,.45)}
+.warn{background:rgba(250,204,21,.14);color:#FDE68A;border:1.5px solid rgba(250,204,21,.45)}
+</style></head><body>
+<div class="o1"></div><div class="o2"></div><div class="o3"></div><div class="grid"></div><div class="grain"></div><div class="fade"></div>
+<div class="top"><div class="logo">Comun<b>IA</b></div><div class="pill">Problema → solución</div></div>
+<div class="card">
+ <div class="hd"><span>Asamblea · Votación</span><span>🗳️ En directo</span></div>
+ <div class="pt">
+  <div class="q"><div><small>Punto 2 del orden del día</small>Pintar la escalera</div><span class="tag ok">✓ Mayoría alcanzada</span></div>
+  <div class="bar"><div class="si" style="width:68%"></div><div class="no" style="width:22%"></div></div>
+  <div class="leg"><span><i style="color:#A78BFA;font-style:normal">■</i> A favor</span><span><i style="color:rgba(255,255,255,.4);font-style:normal">■</i> En contra</span><span>□ Abstención</span></div>
+ </div>
+ <div class="pt">
+  <div class="q"><div><small>Punto 3 del orden del día</small>Instalar ascensor</div><span class="tag warn">⚠ No se alcanza</span></div>
+  <div class="bar"><div class="si" style="width:47%"></div><div class="no" style="width:38%"></div></div>
+  <div class="leg"><span><i style="color:#A78BFA;font-style:normal">■</i> A favor</span><span><i style="color:rgba(255,255,255,.4);font-style:normal">■</i> En contra</span><span>□ Abstención</span></div>
+ </div>
+</div>
+<div class="toast" style="top:590px"><div class="ic2">✓</div>Mayorías calculadas solas.</div>
+<div class="txt">
+ <div class="ba"><span class="x">Calculadora y papel en la junta</span><span>→ <b>El resultado, al votar</b></span></div>
+ <h1>¿Sale o no sale?<br><i>Lo sabes al votar.</i></h1>
+ <div class="sub">ComunIA calcula la mayoría de cada punto y te avisa si no se alcanza. Sin sumar a mano.</div>
+</div>
+<div class="foot"><span>Asambleas · ComunIA</span><span>@comunia.cat</span></div>
+</body></html>
