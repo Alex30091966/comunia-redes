@@ -2070,6 +2070,26 @@
    "metricool_id": 466477421,
    "uuid": "-4205149988541153251",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=-4205149988541153251"
+  },
+  {
+   "fecha": "2026-12-15",
+   "tipo": "post",
+   "tema": "Asistente: le pides una pantalla y te lleva directo",
+   "angulo": "antes/después",
+   "colores": "coral/lavanda",
+   "gancho": "No lo busques. Pídelo.",
+   "pexels_ids": [],
+   "sha256": "713f8132fa4e297d693d56c6e6ecdca39cc4a43b66baff72b7bb4c314f4391c2",
+   "rutas": [
+    "posts/2026-12-15_asistente_te_lleva.png",
+    "posts/2026-12-15_asistente_te_lleva.html"
+   ],
+   "hora": "18:00",
+   "aprobado": false,
+   "draft": true,
+   "metricool_id": 468106807,
+   "uuid": "1261341755162314226",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=1261341755162314226"
   }
  ],
  "nota_registro": "Registro unificado el 2026-11-30 con las entradas de todas las ramas claude/project-thread-*."
