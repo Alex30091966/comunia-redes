@@ -1,0 +1,12 @@
+{"estilo":"cine","acento":"#F472B6","acento2":"#FB923C","escenas":[
+{"dur":4.6,"kicker":"Administradores de fincas","titulo":"Enero: / *tu checklist.*","ui":{"tipo":"lista","titulo":"Enero 2027","items":["Cuotas nuevas","Recibos","Seguros","Revisiones","Juntas"]}},
+{"dur":5.0,"kicker":"1","titulo":"Cuotas 2027, / *aplicadas.*","ui":{"tipo":"estados","titulo":"Cuotas 2027","filas":[{"texto":"1º 1ª","estado":"verde","etiqueta":"Actualizada"},{"texto":"1º 2ª","estado":"verde","etiqueta":"Actualizada"},{"texto":"2º 1ª","estado":"ambar","etiqueta":"Revisar"}]}},
+{"dur":4.8,"kicker":"2","titulo":"Recibos / *de enero.*","ui":{"tipo":"pasos","pasos":["Se generan los recibos","Se envían a cada vecino","Ves quién ha pagado"]}},
+{"dur":4.8,"kicker":"3","titulo":"Seguros / *que vencen.*","ui":{"tipo":"semaforo","titulo":"Seguros","filas":[{"texto":"Aragó 214","estado":"verde","cuando":"Marzo"},{"texto":"Diputació 210","estado":"ambar","cuando":"En 20 días"},{"texto":"Provença 88","estado":"rojo","cuando":"Vencido"}]}},
+{"dur":5.0,"kicker":"4","titulo":"Revisiones / *obligatorias.*","ui":{"tipo":"calendario","dia":"Martes 12 ene","eventos":[{"hora":"9:00","texto":"Ascensor · Aragó 214"},{"hora":"11:30","texto":"Extintores · Provença 88"}]}},
+{"dur":4.8,"kicker":"5","titulo":"Juntas / *convocadas.*","ui":{"tipo":"documento","titulo":"Convocatoria · Junta ordinaria","lineas":["Aprobación de cuentas 2026","Presupuesto 2027","Ruegos y preguntas"],"sello":"Enviada"}},
+{"dur":4.8,"kicker":"6","titulo":"Morosos / *de diciembre.*","ui":{"tipo":"estados","titulo":"Recibos de diciembre","filas":[{"texto":"Marc · 3º 1ª","estado":"verde","etiqueta":"Pagado"},{"texto":"Anna · 4º 2ª","estado":"rojo","etiqueta":"Pendiente"},{"texto":"Oriol · 5º 1ª","estado":"verde","etiqueta":"Pagado"}]}},
+{"dur":4.8,"kicker":"Mientras","titulo":"El agente / *atiende a los vecinos.*","ui":{"tipo":"chat","cabecera":"Vecino · 5º 1ª","mensajes":[{"de":"vecino","texto":"¿Cuánto es la cuota de 2027?"},{"de":"agente","texto":"62 € al mes, desde enero"},{"de":"vecino","texto":"Perfecto"}]}},
+{"dur":5.0,"kicker":"Mito","titulo":"Enero / *no es un caos.*","ui":{"tipo":"mito","mito":"Enero es el mes del caos","realidad":"Con la lista, es un mes más"}},
+{"dur":5.0,"outro":{"tagline":"Empieza enero en orden. Con ComunIA.","cta":"Suscríbete · comunia.cat"}}],
+"portada":{"media":"","kicker":"ADMINISTRADORES","lineas":["Enero","*checklist*"]}}

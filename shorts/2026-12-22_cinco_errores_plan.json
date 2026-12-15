@@ -1,0 +1,12 @@
+{"estilo":"vidrio","acento":"#34D399","acento2":"#22D3EE","escenas":[
+{"dur":4.6,"kicker":"Administradores de fincas","titulo":"5 errores / *que te roban / horas.*","ui":{"tipo":"lista","titulo":"Errores típicos","items":["Coger cada llamada","Teléfonos en el móvil","Morosos a fin de año","Actas a mano","Fechas de memoria"]}},
+{"dur":5.0,"kicker":"Error 1","titulo":"Coger tú / *cada llamada.*","ui":{"tipo":"tachado","antes":"Coges tú cada llamada","despues":"El agente atiende 24 h"}},
+{"dur":4.6,"kicker":"Así","titulo":"El vecino avisa, / *tú no paras.*","ui":{"tipo":"llamada","quien":"Vecino · 2º 1ª","frases":["No funciona el portero","Desde esta mañana","Perfecto, gracias"]}},
+{"dur":5.0,"kicker":"Error 2","titulo":"Los teléfonos, / *en tu móvil.*","ui":{"tipo":"tachado","antes":"Proveedores en tu móvil","despues":"Proveedores por oficio"}},
+{"dur":4.8,"kicker":"Así","titulo":"Pides, / *y confirma.*","ui":{"tipo":"confirmar","peticion":"Avisa al cerrajero de Aragó 214","accion":"Avisar a Claus 24h","detalle":"Puerta del garaje"}},
+{"dur":5.0,"kicker":"Error 3","titulo":"Ver los morosos / *a fin de año.*","ui":{"tipo":"mito","mito":"Los morosos se ven en diciembre","realidad":"Los ves cada día, en rojo"}},
+{"dur":4.8,"kicker":"Error 4","titulo":"Actas / *a mano.*","ui":{"tipo":"tachado","antes":"Acta a mano y escaneada","despues":"Acta en PDF al momento"}},
+{"dur":4.8,"kicker":"Así","titulo":"Sale sola / *de la junta.*","ui":{"tipo":"documento","titulo":"Acta · Junta ordinaria","lineas":["Asistentes y coeficientes","Votaciones con mayoría","Firmas de presidente y secretario"],"sello":"PDF"}},
+{"dur":5.0,"kicker":"Error 5","titulo":"Fiarlo todo / *a la memoria.*","ui":{"tipo":"calendario","dia":"Jueves 14 ene","eventos":[{"hora":"9:00","texto":"Revisión del ascensor"},{"hora":"12:30","texto":"Renovar seguro Aragó 214"}]}},
+{"dur":5.0,"outro":{"tagline":"Menos errores, más horas. Con ComunIA.","cta":"Suscríbete · comunia.cat"}}],
+"portada":{"media":"","kicker":"ADMINISTRADORES","lineas":["5 errores","*que te roban horas*"]}}

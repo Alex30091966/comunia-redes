@@ -1,0 +1,12 @@
+{"estilo":"claro","acento":"#7C3AED","acento2":"#EC4899","escenas":[
+{"dur":4.6,"kicker":"Administradores de fincas","titulo":"Comunidad / *nueva, / en minutos.*","ui":{"tipo":"toast","titulo":"ComunIA","texto":"CP Aragó 214 creada","color":"verde"}},
+{"dur":5.0,"kicker":"Paso 1","titulo":"Sube el Excel / *de vecinos.*","ui":{"tipo":"excel","archivo":"Arago214_vecinos.xlsx","filas":["Joan Vidal · 1º 1ª","Laura Pons · 1º 2ª","Pere Roca · 2º 1ª"],"total":"24 vecinos importados"}},
+{"dur":4.8,"kicker":"Paso 2","titulo":"La ficha, / *completa.*","ui":{"tipo":"ficha","nombre":"CP Aragó 214","direccion":"Aragó 214, Barcelona","pestanas":["Vecinos","Seguro","Proveedores"],"filas":[{"k":"Vecinos","v":"24"},{"k":"Seguro","v":"Vence en marzo"},{"k":"Ascensor","v":"Revisión en mayo"}]}},
+{"dur":4.8,"kicker":"Paso 3","titulo":"Adjunta / *la póliza.*","ui":{"tipo":"documento","titulo":"Póliza del edificio","lineas":["Daños por agua","Responsabilidad civil","Vence: marzo 2027"],"sello":"PDF"}},
+{"dur":4.8,"kicker":"Paso 4","titulo":"Proveedores / *por oficio.*","ui":{"tipo":"lista","titulo":"Proveedores","items":["Fontanero","Electricista","Ascensores","Cerrajero"]}},
+{"dur":5.0,"kicker":"Paso 5","titulo":"Obligaciones, / *con fecha.*","ui":{"tipo":"semaforo","titulo":"CP Aragó 214","filas":[{"texto":"Seguro","estado":"verde","cuando":"Al día"},{"texto":"Revisión ascensor","estado":"ambar","cuando":"En mayo"},{"texto":"Certificado eficiencia","estado":"rojo","cuando":"Falta"}]}},
+{"dur":4.8,"kicker":"Desde ya","titulo":"Los vecinos / *escriben al agente.*","ui":{"tipo":"chat","cabecera":"Vecina · 1º 2ª","mensajes":[{"de":"vecino","texto":"¿Cuándo es la próxima junta?"},{"de":"agente","texto":"El 20 de enero a las 19:00"},{"de":"vecino","texto":"¡Gracias!"}]}},
+{"dur":4.8,"kicker":"Tú","titulo":"Lo revisas / *y confirmas.*","ui":{"tipo":"confirmar","peticion":"Avisa al electricista de Aragó 214","accion":"Avisar a Llum BCN","detalle":"Luz de la escalera"}},
+{"dur":4.8,"kicker":"Cada mañana","titulo":"Todo, en / *un email.*","ui":{"tipo":"email","de":"ComunIA","asunto":"Resumen · CP Aragó 214","lineas":["1 aviso nuevo","Junta el 20 de enero","Seguro al día"]}},
+{"dur":5.2,"outro":{"tagline":"Da de alta tu comunidad con ComunIA.","cta":"Suscríbete · comunia.cat"}}],
+"portada":{"media":"","kicker":"ADMINISTRADORES","lineas":["Comunidad nueva","*en minutos*"]}}
