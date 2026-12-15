@@ -2085,9 +2085,9 @@
     "posts/2026-12-15_asistente_te_lleva.html"
    ],
    "hora": "18:00",
-   "aprobado": false,
-   "draft": true,
-   "metricool_id": 468106807,
+   "aprobado": true,
+   "draft": false,
+   "metricool_id": 469319086,
    "uuid": "1261341755162314226",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=1261341755162314226"
   }
