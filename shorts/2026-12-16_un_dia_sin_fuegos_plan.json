@@ -1,0 +1,36 @@
+{
+ "estilo": "partido",
+ "acento": "#22D3EE",
+ "acento2": "#A78BFA",
+ "escenas": [
+  {"dur": 4.6, "kicker": "Administradores de fincas", "titulo": "Un día / *sin apagar / fuegos.*",
+   "ui": {"tipo": "toast", "titulo": "ComunIA", "texto": "Todo en orden para hoy", "color": "verde"}},
+  {"dur": 5.0, "kicker": "08:00", "titulo": "El día empieza / *resumido.*",
+   "ui": {"tipo": "email", "de": "ComunIA", "asunto": "Tu resumen de hoy", "lineas": ["2 averías nuevas", "1 junta a las 18:00", "3 recibos pendientes"]}},
+  {"dur": 5.0, "kicker": "09:30", "titulo": "Un vecino / *avisa por WhatsApp.*",
+   "ui": {"tipo": "chat", "cabecera": "Vecino · 3º 2ª", "mensajes": [
+     {"de": "vecino", "texto": "Hay agua en el rellano"},
+     {"de": "agente", "texto": "¿Sale del techo o de una puerta?"},
+     {"de": "vecino", "texto": "Del techo, junto al ascensor"}]}},
+  {"dur": 5.0, "kicker": "09:32", "titulo": "El agente / *avisa al fontanero.*",
+   "ui": {"tipo": "flujo", "nodos": ["Vecino", "ComunIA", "Fontanero"], "llamada": "Llamando al fontanero…", "hecho": "Visita mañana 9:00"}},
+  {"dur": 4.8, "kicker": "12:00", "titulo": "¿Quién llama? / *Lo sabes.*",
+   "ui": {"tipo": "busqueda", "consulta": "612 44…", "nombre": "Marta Soler", "detalle": "Aragó 214 · 1º 2ª", "estado": "verde"}},
+  {"dur": 4.8, "kicker": "13:30", "titulo": "Quién debe, / *de un vistazo.*",
+   "ui": {"tipo": "estados", "titulo": "Recibos de diciembre", "filas": [
+     {"texto": "Jordi · 1º 1ª", "estado": "verde", "etiqueta": "Pagado"},
+     {"texto": "Núria · 2º 1ª", "estado": "rojo", "etiqueta": "Pendiente"},
+     {"texto": "Pau · 4º 2ª", "estado": "verde", "etiqueta": "Pagado"}]}},
+  {"dur": 4.6, "kicker": "16:00", "titulo": "Nada / *se olvida.*",
+   "ui": {"tipo": "semaforo", "titulo": "Obligaciones", "filas": [
+     {"texto": "Seguro del edificio", "estado": "verde", "cuando": "Al día"},
+     {"texto": "Revisión ascensor", "estado": "ambar", "cuando": "En 12 días"},
+     {"texto": "ITE", "estado": "rojo", "cuando": "Vencida"}]}},
+  {"dur": 5.0, "kicker": "18:00", "titulo": "Junta: / *la mayoría, sola.*",
+   "ui": {"tipo": "votacion", "pregunta": "¿Presupuesto 2027?", "opciones": [{"texto": "A favor", "pct": 72}, {"texto": "En contra", "pct": 28}], "mayoria": 50, "resultado": "Aprobado"}},
+  {"dur": 4.8, "kicker": "19:30", "titulo": "Acta firmada, / *sin papel.*",
+   "ui": {"tipo": "firma", "nombre": "Presidenta", "texto": "Firma en la tablet"}},
+  {"dur": 5.0, "outro": {"tagline": "Tu despacho, en orden. Con ComunIA.", "cta": "Suscríbete · comunia.cat"}}
+ ],
+ "portada": {"media": "", "kicker": "ADMINISTRADORES", "lineas": ["Un día", "*sin fuegos*"]}
+}
