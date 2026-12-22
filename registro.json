@@ -2205,9 +2205,9 @@
     "posts/2026-12-23_proveedor_que_toca.html"
    ],
    "hora": "18:00",
-   "aprobado": false,
-   "draft": true,
-   "metricool_id": 480903983,
+   "aprobado": true,
+   "draft": false,
+   "metricool_id": 480905492,
    "uuid": "3780170952490634670",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=3780170952490634670"
   }
