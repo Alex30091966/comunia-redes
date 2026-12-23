@@ -2225,9 +2225,9 @@
     "posts/2026-12-24_nada_en_rojo.html"
    ],
    "hora": "18:00",
-   "aprobado": false,
-   "draft": true,
-   "metricool_id": 482816522,
+   "aprobado": true,
+   "draft": false,
+   "metricool_id": 482817814,
    "uuid": "3971629732322297999",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=3971629732322297999"
   }
