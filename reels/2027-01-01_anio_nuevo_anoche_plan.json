@@ -1,0 +1,112 @@
+{
+ "estilo": "vidrio",
+ "acento": "#22D3EE",
+ "acento2": "#8B5CF6",
+ "mus": "tech",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "1 de enero",
+   "titulo": "Año nuevo. / *¿Qué pasó / anoche?*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Nueva avería",
+    "texto": "Portal · La puerta no cierra",
+    "color": "rojo"
+   }
+  },
+  {
+   "dur": 5.4,
+   "kicker": "00:40 · WhatsApp",
+   "titulo": "El vecino / *lo cuenta.*",
+   "ui": {
+    "tipo": "chat",
+    "cabecera": "ComunIA · Averías",
+    "mensajes": [
+     {
+      "de": "vecino",
+      "texto": "La puerta del portal no cierra"
+     },
+     {
+      "de": "agente",
+      "texto": "¿Se queda abierta o no abre?"
+     },
+     {
+      "de": "vecino",
+      "texto": "Se queda abierta"
+     },
+     {
+      "de": "agente",
+      "texto": "Apuntado. Aviso al cerrajero."
+     }
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Avisa a quien toca",
+   "titulo": "La empresa, / *ya avisada.*",
+   "ui": {
+    "tipo": "flujo",
+    "nodos": [
+     "Vecino",
+     "Agente IA",
+     "Cerrajero"
+    ],
+    "llamada": "Llamando al cerrajero…",
+    "hecho": "Cerrajero avisado"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Por la mañana",
+   "titulo": "Lo ves / *al despertar.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Avisos de Nochevieja",
+    "filas": [
+     {
+      "texto": "Puerta del portal",
+      "estado": "ambar",
+      "etiqueta": "Empresa avisada"
+     },
+     {
+      "texto": "Luz de la escalera",
+      "estado": "verde",
+      "etiqueta": "Resuelta"
+     },
+     {
+      "texto": "Ruido en el garaje",
+      "estado": "rojo",
+      "etiqueta": "Sin gestionar"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Mito vs. realidad",
+   "titulo": "Festivo, / *pero atendido.*",
+   "ui": {
+    "tipo": "mito",
+    "mito": "En festivo no atiende nadie",
+    "realidad": "El agente atiende también el 1 de enero"
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "Feliz 2027. Tus comunidades, atendidas.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "1 DE ENERO",
+  "lineas": [
+   "¿Qué pasó",
+   "*anoche?*"
+  ]
+ }
+}

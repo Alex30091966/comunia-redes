@@ -1,0 +1,86 @@
+{
+ "estilo": "claro",
+ "acento": "#EA580C",
+ "acento2": "#DB2777",
+ "mus": "house",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "Después de las fiestas",
+   "titulo": "¿Y la / *contraseña?*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Contraseña incorrecta",
+    "texto": "Mi cuenta · Inicia sesión",
+    "color": "rojo"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "¿Sabías que…?",
+   "titulo": "Todo en / *Mi cuenta.*",
+   "ui": {
+    "tipo": "lista",
+    "titulo": "Mi cuenta",
+    "items": [
+     "Contraseña",
+     "Email de recuperación",
+     "Resumen diario por email"
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Por si acaso",
+   "titulo": "Pon un email / *de recuperación.*",
+   "ui": {
+    "tipo": "tachado",
+    "antes": "Quedarte sin entrar",
+    "despues": "Email de recuperación"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Actívalo",
+   "titulo": "Y el resumen, / *cada día.*",
+   "ui": {
+    "tipo": "email",
+    "de": "ComunIA",
+    "asunto": "Tu resumen de hoy",
+    "lineas": [
+     "Averías: 1 nueva",
+     "Juntas: jueves 19:00",
+     "Morosos: sin cambios"
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Hoy mismo",
+   "titulo": "Tres pasos / *y listo.*",
+   "ui": {
+    "tipo": "pasos",
+    "pasos": [
+     "Entra en Mi cuenta",
+     "Cambia la contraseña",
+     "Activa el resumen"
+    ]
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "Tu cuenta, a punto para 2027.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "MI CUENTA",
+  "lineas": [
+   "¿Y la",
+   "*contraseña?*"
+  ]
+ }
+}

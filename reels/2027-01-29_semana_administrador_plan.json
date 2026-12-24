@@ -1,0 +1,120 @@
+{
+ "estilo": "partido",
+ "acento": "#60A5FA",
+ "acento2": "#F472B6",
+ "mus": "pluck",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "Último viernes de enero",
+   "titulo": "¿Cómo / *ha ido / la semana?*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Semana cerrada",
+    "texto": "Viernes 29 · 18:00",
+    "color": "verde"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Lunes",
+   "titulo": "De un vistazo, / *en el Resumen.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Resumen",
+    "filas": [
+     {
+      "texto": "Comunidades",
+      "estado": "verde",
+      "etiqueta": "Al día"
+     },
+     {
+      "texto": "Averías pendientes",
+      "estado": "ambar",
+      "etiqueta": "2"
+     },
+     {
+      "texto": "Morosos",
+      "estado": "rojo",
+      "etiqueta": "3"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Miércoles",
+   "titulo": "La agenda, / *sin papelitos.*",
+   "ui": {
+    "tipo": "calendario",
+    "dia": "Miércoles 27 ene",
+    "eventos": [
+     {
+      "hora": "10:00",
+      "texto": "Visita Aragó 45"
+     },
+     {
+      "hora": "19:00",
+      "texto": "Junta Pàdua 8"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 5.2,
+   "kicker": "Miércoles, 19:00",
+   "titulo": "Votada / *y calculada.*",
+   "ui": {
+    "tipo": "votacion",
+    "pregunta": "Nuevo portero automático",
+    "opciones": [
+     {
+      "texto": "A favor",
+      "pct": 72
+     },
+     {
+      "texto": "En contra",
+      "pct": 18
+     },
+     {
+      "texto": "Abstención",
+      "pct": 10
+     }
+    ],
+    "mayoria": 50,
+    "resultado": "Aprobado"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Viernes",
+   "titulo": "Certificados, / *en un clic.*",
+   "ui": {
+    "tipo": "documento",
+    "titulo": "Certificado · Al corriente",
+    "lineas": [
+     "Comunidad Aragó 45",
+     "Vivienda 1º 2ª",
+     "Al corriente de pago"
+    ],
+    "sello": "PDF"
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "Así se cierra enero con ComunIA.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "UNA SEMANA",
+  "lineas": [
+   "¿Cómo ha",
+   "*ido la",
+   "semana?*"
+  ]
+ }
+}

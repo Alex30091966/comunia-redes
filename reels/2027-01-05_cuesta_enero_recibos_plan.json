@@ -1,0 +1,95 @@
+{
+ "estilo": "editorial",
+ "acento": "#F472B6",
+ "acento2": "#FBBF24",
+ "mus": "pluck",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "Primera semana del año",
+   "titulo": "Cuesta / *de enero.* / Recibos devueltos.",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Recibo devuelto",
+    "texto": "Laura · 2º 2ª · Enero",
+    "color": "rojo"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Vecinos y morosos",
+   "titulo": "Los que deben, / *arriba.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Vecinos · Mallorca 12",
+    "filas": [
+     {
+      "texto": "Laura · 2º 2ª",
+      "estado": "rojo",
+      "etiqueta": "Debe"
+     },
+     {
+      "texto": "Jordi · 4º 1ª",
+      "estado": "rojo",
+      "etiqueta": "Debe"
+     },
+     {
+      "texto": "Ana · 1º 1ª",
+      "estado": "verde",
+      "etiqueta": "Al corriente"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "El aviso que toca",
+   "titulo": "Recordatorio, / *con un clic.*",
+   "ui": {
+    "tipo": "tachado",
+    "antes": "Llamar uno a uno",
+    "despues": "Recordatorio con un clic"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Si hace falta",
+   "titulo": "¿Certificado? / *En PDF.*",
+   "ui": {
+    "tipo": "documento",
+    "titulo": "Certificado de deuda",
+    "lineas": [
+     "Comunidad Mallorca 12",
+     "Vivienda 2º 2ª",
+     "Importe pendiente"
+    ],
+    "sello": "PDF"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Mito vs. realidad",
+   "titulo": "Sin perseguir / *a nadie.*",
+   "ui": {
+    "tipo": "mito",
+    "mito": "Reclamar te quita la mañana",
+    "realidad": "Lo ves, avisas y sigues"
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "Enero cuesta. Reclamar, no.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "CUESTA DE ENERO",
+  "lineas": [
+   "Recibos",
+   "*devueltos*"
+  ]
+ }
+}

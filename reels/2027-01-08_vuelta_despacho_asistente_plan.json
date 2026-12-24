@@ -1,0 +1,97 @@
+{
+ "estilo": "claro",
+ "acento": "#7C3AED",
+ "acento2": "#EC4899",
+ "mus": "lofi",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "Después de Reyes",
+   "titulo": "Vuelves. / *¿Por dónde / empiezas?*",
+   "ui": {
+    "tipo": "lista",
+    "titulo": "Al volver",
+    "items": [
+     "Averías abiertas",
+     "Juntas de enero",
+     "Facturas nuevas",
+     "Reuniones"
+    ]
+   }
+  },
+  {
+   "dur": 5.2,
+   "kicker": "Pregunta 1",
+   "titulo": "Pregúntale. / *Te lleva / a la pantalla.*",
+   "ui": {
+    "tipo": "chat",
+    "cabecera": "Asistente",
+    "mensajes": [
+     {
+      "de": "vecino",
+      "texto": "¿Qué averías hay abiertas?"
+     },
+     {
+      "de": "agente",
+      "texto": "Te llevo a Averías."
+     }
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Pregunta 2",
+   "titulo": "Díctale / *la reunión.*",
+   "ui": {
+    "tipo": "calendario",
+    "dia": "Martes 12 ene",
+    "eventos": [
+     {
+      "hora": "10:00",
+      "texto": "Reunión presidente Diputació 210"
+     },
+     {
+      "hora": "17:00",
+      "texto": "Visita garaje Mallorca 12"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Antes de nada",
+   "titulo": "Te enseña / *lo que hará.*",
+   "ui": {
+    "tipo": "confirmar",
+    "peticion": "Llévame a las juntas de enero",
+    "accion": "Abrir Asambleas",
+    "detalle": "Juntas de enero"
+   }
+  },
+  {
+   "dur": 4.6,
+   "kicker": "Siempre",
+   "titulo": "Nada sin / *tu confirmar.*",
+   "ui": {
+    "tipo": "tachado",
+    "antes": "La IA lo hace sola",
+    "despues": "Tú confirmas"
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "Vuelve con calma. Pregúntale al Asistente.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "VUELTA AL DESPACHO",
+  "lineas": [
+   "¿Por dónde",
+   "*empiezas?*"
+  ]
+ }
+}

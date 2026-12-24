@@ -1,0 +1,118 @@
+{
+ "estilo": "vidrio",
+ "acento": "#E879F9",
+ "acento2": "#818CF8",
+ "mus": "pluck",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "Enero, clientes nuevos",
+   "titulo": "¿Te llegan / *comunidades / nuevas?*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Nuevo cliente",
+    "texto": "Cartera de comunidades · Excel",
+    "color": "verde"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Importar",
+   "titulo": "Un Excel. / *Todas dentro.*",
+   "ui": {
+    "tipo": "excel",
+    "archivo": "cartera_enero.xlsx",
+    "filas": [
+     "Comunidad Aragó 45",
+     "Comunidad Pàdua 8",
+     "Comunidad Sants 112"
+    ],
+    "total": "Comunidades y propietarios importados"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Ficha",
+   "titulo": "Cada una, / *con su ficha.*",
+   "ui": {
+    "tipo": "ficha",
+    "nombre": "Comunidad Aragó 45",
+    "direccion": "C/ Aragó 45 · Barcelona",
+    "pestanas": [
+     "Datos",
+     "Edificio",
+     "Seguro",
+     "Documentos"
+    ],
+    "filas": [
+     {
+      "k": "Propietarios",
+      "v": "Importados"
+     },
+     {
+      "k": "Seguro",
+      "v": "Por subir"
+     },
+     {
+      "k": "Documentos",
+      "v": "Vacío"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Buscador",
+   "titulo": "Y los vecinos, / *a un clic.*",
+   "ui": {
+    "tipo": "busqueda",
+    "consulta": "Soler",
+    "nombre": "Marta Soler · 3º 1ª",
+    "detalle": "Comunidad Pàdua 8",
+    "estado": "verde"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Obligaciones",
+   "titulo": "Lo que vence, / *a la vista.*",
+   "ui": {
+    "tipo": "semaforo",
+    "titulo": "Obligaciones · Aragó 45",
+    "filas": [
+     {
+      "texto": "Seguro del edificio",
+      "estado": "ambar",
+      "cuando": "en 20 días"
+     },
+     {
+      "texto": "Revisión ascensor",
+      "estado": "verde",
+      "cuando": "junio"
+     },
+     {
+      "texto": "Inspección técnica",
+      "estado": "rojo",
+      "cuando": "vencida"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "Cartera nueva, sin teclear.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "CARTERA NUEVA",
+  "lineas": [
+   "Un Excel.",
+   "*Todas",
+   "dentro*"
+  ]
+ }
+}

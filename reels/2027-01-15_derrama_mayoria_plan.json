@@ -1,0 +1,103 @@
+{
+ "estilo": "cine",
+ "acento": "#F97316",
+ "acento2": "#FDE047",
+ "mus": "tech",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "Junta extraordinaria",
+   "titulo": "Derrama / *de fachada.* / ¿Sale?",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Junta extraordinaria",
+    "texto": "Derrama · Obras de fachada",
+    "color": "ambar"
+   }
+  },
+  {
+   "dur": 5.4,
+   "kicker": "En la junta",
+   "titulo": "Se vota. / *¿Llega a / la mayoría?*",
+   "ui": {
+    "tipo": "votacion",
+    "pregunta": "Derrama fachada",
+    "opciones": [
+     {
+      "texto": "A favor",
+      "pct": 44
+     },
+     {
+      "texto": "En contra",
+      "pct": 38
+     },
+     {
+      "texto": "Abstención",
+      "pct": 18
+     }
+    ],
+    "mayoria": 60,
+    "resultado": "No se alcanza la mayoría"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Al momento",
+   "titulo": "Te avisa / *si no llega.*",
+   "ui": {
+    "tipo": "mito",
+    "mito": "Las mayorías se cuentan a mano después",
+    "realidad": "Se calculan solas y avisa si no llega"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Acta en PDF",
+   "titulo": "Y el acta / *lo recoge.*",
+   "ui": {
+    "tipo": "documento",
+    "titulo": "Acta · Junta extraordinaria",
+    "lineas": [
+     "Derrama fachada: no aprobada",
+     "Mayoría no alcanzada",
+     "Se volverá a votar"
+    ],
+    "sello": "PDF"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Lo que toca",
+   "titulo": "A la agenda, / *la siguiente.*",
+   "ui": {
+    "tipo": "calendario",
+    "dia": "Jueves 4 feb",
+    "eventos": [
+     {
+      "hora": "10:00",
+      "texto": "Pedir otro presupuesto"
+     },
+     {
+      "hora": "19:00",
+      "texto": "Segunda junta · Fachada"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "Juntas sin cuentas a mano.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "JUNTA EXTRAORDINARIA",
+  "lineas": [
+   "¿Sale",
+   "*la derrama?*"
+  ]
+ }
+}

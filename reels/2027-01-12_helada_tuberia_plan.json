@@ -1,0 +1,100 @@
+{
+ "estilo": "partido",
+ "acento": "#38BDF8",
+ "acento2": "#A3E635",
+ "mus": "house",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "Noche de helada",
+   "titulo": "Bajo cero. / *Revienta / una tubería.*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Nueva avería",
+    "texto": "Tubería · Patio de luces",
+    "color": "rojo"
+   }
+  },
+  {
+   "dur": 5.2,
+   "kicker": "7:10 de la mañana",
+   "titulo": "Llama / *una vecina.*",
+   "ui": {
+    "tipo": "llamada",
+    "quien": "Vecina · Bajo 2ª",
+    "frases": [
+     "Sale agua en el patio",
+     "Es la tubería común",
+     "Gracias, quedo atento"
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "7:12",
+   "titulo": "El agente / *llama al / fontanero.*",
+   "ui": {
+    "tipo": "flujo",
+    "nodos": [
+     "Vecino",
+     "Agente IA",
+     "Fontanero"
+    ],
+    "llamada": "Llamando al fontanero…",
+    "hecho": "Fontanero avisado"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Tú, en el panel",
+   "titulo": "Del rojo / *al verde.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Tubería patio de luces",
+    "filas": [
+     {
+      "texto": "7:10 · Avería apuntada",
+      "estado": "rojo",
+      "etiqueta": "Sin gestionar"
+     },
+     {
+      "texto": "7:12 · Fontanero avisado",
+      "estado": "ambar",
+      "etiqueta": "Empresa avisada"
+     },
+     {
+      "texto": "12:30 · Reparada",
+      "estado": "verde",
+      "etiqueta": "Resuelta"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Ojo",
+   "titulo": "¿Y si es / *dentro / de casa?*",
+   "ui": {
+    "tipo": "mito",
+    "mito": "Si es en su piso, también llama al fontanero",
+    "realidad": "Dentro de la vivienda, que lo lleve su seguro"
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "Que la helada no te pille al teléfono.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "OLA DE FRÍO",
+  "lineas": [
+   "Bajo cero.",
+   "*Tubería",
+   "rota*"
+  ]
+ }
+}

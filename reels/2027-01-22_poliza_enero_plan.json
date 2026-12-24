@@ -1,0 +1,108 @@
+{
+ "estilo": "editorial",
+ "acento": "#4ADE80",
+ "acento2": "#2DD4BF",
+ "mus": "lofi",
+ "escenas": [
+  {
+   "dur": 3.8,
+   "kicker": "Renovaciones de enero",
+   "titulo": "Llega / *la póliza / nueva.*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Póliza renovada",
+    "texto": "Seguro · Diputació 210",
+    "color": "ambar"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Mito vs. realidad",
+   "titulo": "¿Leerla / *entera?* / No.",
+   "ui": {
+    "tipo": "mito",
+    "mito": "Hay que leerla entera para archivarla",
+    "realidad": "El Asistente te dice qué es"
+   }
+  },
+  {
+   "dur": 5.2,
+   "kicker": "Con el clip",
+   "titulo": "Te dice / *qué es y / dónde va.*",
+   "ui": {
+    "tipo": "chat",
+    "cabecera": "Asistente",
+    "mensajes": [
+     {
+      "de": "vecino",
+      "texto": "📎 poliza_2027.pdf"
+     },
+     {
+      "de": "agente",
+      "texto": "Es la póliza del edificio."
+     },
+     {
+      "de": "agente",
+      "texto": "Va en Seguro de Diputació 210."
+     }
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Tú decides",
+   "titulo": "Confirmas / *y se guarda.*",
+   "ui": {
+    "tipo": "confirmar",
+    "peticion": "Guárdala",
+    "accion": "Guardar en Seguro",
+    "detalle": "Póliza 2027 · Diputació 210"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Dónde queda",
+   "titulo": "En la ficha, / *pestaña Seguro.*",
+   "ui": {
+    "tipo": "ficha",
+    "nombre": "Comunidad Diputació 210",
+    "direccion": "C/ Diputació 210 · Barcelona",
+    "pestanas": [
+     "Datos",
+     "Edificio",
+     "Seguro",
+     "Documentos"
+    ],
+    "filas": [
+     {
+      "k": "Póliza",
+      "v": "2027 · Guardada"
+     },
+     {
+      "k": "Vence",
+      "v": "Enero 2028"
+     },
+     {
+      "k": "Documentos",
+      "v": "Al día"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.4,
+   "outro": {
+    "tagline": "Pólizas en su sitio, sin leer de más.",
+    "cta": "Síguenos · @comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "PÓLIZA NUEVA",
+  "lineas": [
+   "¿Leerla",
+   "*entera?*"
+  ]
+ }
+}
