@@ -1,0 +1,187 @@
+{
+ "estilo": "claro",
+ "acento": "#059669",
+ "acento2": "#0EA5E9",
+ "escenas": [
+  {
+   "dur": 4.6,
+   "kicker": "Guía rápida",
+   "titulo": "Verde, ámbar, / *rojo.* / Tu panel habla.",
+   "ui": {
+    "tipo": "semaforo",
+    "titulo": "Tres colores",
+    "filas": [
+     {
+      "texto": "Verde",
+      "estado": "verde",
+      "cuando": "Todo bien"
+     },
+     {
+      "texto": "Ámbar",
+      "estado": "ambar",
+      "cuando": "Atento"
+     },
+     {
+      "texto": "Rojo",
+      "estado": "rojo",
+      "cuando": "Actúa"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "En vecinos",
+   "titulo": "Verde paga, / *rojo debe.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Vecinos · Còrsega 88",
+    "filas": [
+     {
+      "texto": "Anna · 1º 2ª",
+      "estado": "verde",
+      "etiqueta": "Al corriente"
+     },
+     {
+      "texto": "Marc · 3º 1ª",
+      "estado": "rojo",
+      "etiqueta": "Debe"
+     },
+     {
+      "texto": "Laia · 5º 2ª",
+      "estado": "verde",
+      "etiqueta": "Al corriente"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Rojo",
+   "titulo": "Y el aviso / *que toca.*",
+   "ui": {
+    "tipo": "confirmar",
+    "peticion": "Avisar a Marc · 3º 1ª",
+    "accion": "Enviar recordatorio",
+    "detalle": "Un clic"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "En obligaciones",
+   "titulo": "Las fechas, / *con color.*",
+   "ui": {
+    "tipo": "semaforo",
+    "titulo": "Obligaciones",
+    "filas": [
+     {
+      "texto": "Seguro del edificio",
+      "estado": "verde",
+      "cuando": "Al día"
+     },
+     {
+      "texto": "Revisión ascensor",
+      "estado": "ambar",
+      "cuando": "Se acerca"
+     },
+     {
+      "texto": "Extintores",
+      "estado": "rojo",
+      "cuando": "Vencida"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Ámbar",
+   "titulo": "Se acerca. / *A la agenda.*",
+   "ui": {
+    "tipo": "calendario",
+    "dia": "Lunes 18 ene",
+    "eventos": [
+     {
+      "hora": "9:30",
+      "texto": "Revisión del ascensor"
+     },
+     {
+      "hora": "12:00",
+      "texto": "Llamar al ascensorista"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "En averías",
+   "titulo": "Rojo: / *sin gestionar.*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Nueva avería",
+    "texto": "Luz fundida en la escalera",
+    "color": "rojo"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Ámbar",
+   "titulo": "Empresa / *avisada.*",
+   "ui": {
+    "tipo": "flujo",
+    "nodos": [
+     "Vecino",
+     "ComunIA",
+     "Electricista"
+    ],
+    "llamada": "Llamando a Llum Garcia…",
+    "hecho": "Empresa avisada"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Verde",
+   "titulo": "Avería / *resuelta.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Averías · Còrsega 88",
+    "filas": [
+     {
+      "texto": "Luz escalera",
+      "estado": "verde",
+      "etiqueta": "Resuelta"
+     },
+     {
+      "texto": "Portero",
+      "estado": "ambar",
+      "etiqueta": "Avisada"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "La regla",
+   "titulo": "Mira el rojo. / *Lo demás, espera.*",
+   "ui": {
+    "tipo": "mito",
+    "mito": "Hay que revisarlo todo",
+    "realidad": "Empieza por lo que está en rojo"
+   }
+  },
+  {
+   "dur": 5.0,
+   "outro": {
+    "tagline": "Tu despacho, en colores claros. ComunIA.",
+    "cta": "Suscríbete · comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "GUÍA RÁPIDA",
+  "lineas": [
+   "Verde, ámbar,",
+   "*rojo*"
+  ]
+ }
+}

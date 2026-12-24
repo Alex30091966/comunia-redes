@@ -1,0 +1,163 @@
+{
+ "estilo": "claro",
+ "acento": "#C026D3",
+ "acento2": "#EA580C",
+ "escenas": [
+  {
+   "dur": 4.6,
+   "kicker": "Test de 45 segundos",
+   "titulo": "¿Qué harías / *tú?*",
+   "ui": {
+    "tipo": "lista",
+    "titulo": "4 casos",
+    "items": [
+     "Gotera en un piso",
+     "Votación al 48 %",
+     "Recibo sin pagar",
+     "Factura en el correo"
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Caso 1",
+   "titulo": "Gotea / *dentro de / un piso.*",
+   "ui": {
+    "tipo": "llamada",
+    "quien": "Vecina · 2º 2ª",
+    "frases": [
+     "Me gotea el baño",
+     "¿Es dentro de tu vivienda?",
+     "Sí, dentro de casa"
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Respuesta",
+   "titulo": "A su / *seguro.*",
+   "ui": {
+    "tipo": "chat",
+    "cabecera": "Vecina · 2º 2ª",
+    "mensajes": [
+     {
+      "de": "agente",
+      "texto": "Es en tu vivienda: llévalo con tu seguro"
+     },
+     {
+      "de": "vecino",
+      "texto": "Vale, les llamo ahora"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Caso 2",
+   "titulo": "Votas / *y sale 48 %.*",
+   "ui": {
+    "tipo": "votacion",
+    "pregunta": "¿Instalar placas solares?",
+    "opciones": [
+     {
+      "texto": "A favor",
+      "pct": 48
+     },
+     {
+      "texto": "En contra",
+      "pct": 52
+     }
+    ],
+    "mayoria": 50,
+    "resultado": "No se alcanza"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Respuesta",
+   "titulo": "Ya te / *lo avisó.*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Votación",
+    "texto": "No se alcanza la mayoría",
+    "color": "ambar"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Caso 3",
+   "titulo": "Un recibo / *sin pagar.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Vecinos · Balmes 45",
+    "filas": [
+     {
+      "texto": "Oriol · 3º 2ª",
+      "estado": "rojo",
+      "etiqueta": "Debe"
+     },
+     {
+      "texto": "Sara · 1º 1ª",
+      "estado": "verde",
+      "etiqueta": "Al corriente"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Respuesta",
+   "titulo": "Recordatorio, / *un clic.*",
+   "ui": {
+    "tipo": "confirmar",
+    "peticion": "Recordatorio a Oriol · 3º 2ª",
+    "accion": "Enviar recordatorio",
+    "detalle": "Recibo pendiente"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Caso 4",
+   "titulo": "Una factura / *que no sabes / dónde va.*",
+   "ui": {
+    "tipo": "documento",
+    "titulo": "Factura · Electricidad",
+    "lineas": [
+     "Es una factura de electricista",
+     "Comunidad: Balmes 45",
+     "Guárdala en Documentos"
+    ],
+    "sello": "Clip"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "¿Cuántas acertaste?",
+   "titulo": "Con ComunIA, / *las cuatro.*",
+   "ui": {
+    "tipo": "pasos",
+    "pasos": [
+     "Seguro del vecino",
+     "Aviso de mayoría",
+     "Recordatorio",
+     "Clip del Asistente"
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "outro": {
+    "tagline": "Respuestas rápidas para tu despacho. ComunIA.",
+    "cta": "Suscríbete · comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "TEST",
+  "lineas": [
+   "¿Qué harías",
+   "*tú?*"
+  ]
+ }
+}

@@ -1,0 +1,178 @@
+{
+ "estilo": "vidrio",
+ "acento": "#F97316",
+ "acento2": "#F43F5E",
+ "escenas": [
+  {
+   "dur": 4.6,
+   "kicker": "Lo que nos preguntáis",
+   "titulo": "«Vale, / *pero… / ¿y si…?»*",
+   "ui": {
+    "tipo": "lista",
+    "titulo": "Vuestras dudas",
+    "items": [
+     "¿Y si es en un piso?",
+     "¿Y si falta un dato?",
+     "¿Y si no hay mayoría?",
+     "¿Y si se me pasa una fecha?",
+     "¿Y si pido algo mal?"
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "¿Y si la avería es en un piso?",
+   "titulo": "No molesta / *a ninguna empresa.*",
+   "ui": {
+    "tipo": "chat",
+    "cabecera": "Vecino · 1º 2ª",
+    "mensajes": [
+     {
+      "de": "vecino",
+      "texto": "Gotea el grifo de mi cocina"
+     },
+     {
+      "de": "agente",
+      "texto": "Es dentro de tu vivienda: llévalo con tu seguro de hogar"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "¿Y si falta un dato?",
+   "titulo": "El agente / *lo pregunta.*",
+   "ui": {
+    "tipo": "chat",
+    "cabecera": "Vecina · 3º 1ª",
+    "mensajes": [
+     {
+      "de": "vecino",
+      "texto": "No va el ascensor"
+     },
+     {
+      "de": "agente",
+      "texto": "¿En qué portal y en qué planta se ha parado?"
+     },
+     {
+      "de": "vecino",
+      "texto": "Portal B, en el 2º"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Y después",
+   "titulo": "Llama / *a quien toca.*",
+   "ui": {
+    "tipo": "flujo",
+    "nodos": [
+     "Vecina",
+     "ComunIA",
+     "Ascensores"
+    ],
+    "llamada": "Llamando a Elevant…",
+    "hecho": "Empresa avisada"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "¿Y si no hay mayoría?",
+   "titulo": "Te avisa / *en la junta.*",
+   "ui": {
+    "tipo": "votacion",
+    "pregunta": "¿Cambiar el portero?",
+    "opciones": [
+     {
+      "texto": "A favor",
+      "pct": 46
+     },
+     {
+      "texto": "En contra",
+      "pct": 54
+     }
+    ],
+    "mayoria": 50,
+    "resultado": "No se alcanza"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "¿Y si se me pasa una fecha?",
+   "titulo": "Se pone / *en ámbar antes.*",
+   "ui": {
+    "tipo": "semaforo",
+    "titulo": "Obligaciones",
+    "filas": [
+     {
+      "texto": "Inspección del ascensor",
+      "estado": "ambar",
+      "cuando": "Se acerca"
+     },
+     {
+      "texto": "Seguro del edificio",
+      "estado": "verde",
+      "cuando": "Al día"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "¿Y si pido algo mal?",
+   "titulo": "Lo ves / *antes.*",
+   "ui": {
+    "tipo": "confirmar",
+    "peticion": "Avisa al electricista de Còrsega",
+    "accion": "Llamar a Llum Garcia",
+    "detalle": "¿Es correcto?"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "¿Y si no sé dónde está algo?",
+   "titulo": "Pregúntale. / *Te lleva.*",
+   "ui": {
+    "tipo": "chat",
+    "cabecera": "Asistente",
+    "mensajes": [
+     {
+      "de": "vecino",
+      "texto": "¿Dónde veo los morosos de Còrsega?"
+     },
+     {
+      "de": "agente",
+      "texto": "Te llevo a Vecinos · Còrsega 88"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Respuesta corta",
+   "titulo": "Para eso / *está pensado.*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "ComunIA",
+    "texto": "Dudas resueltas",
+    "color": "verde"
+   }
+  },
+  {
+   "dur": 5.0,
+   "outro": {
+    "tagline": "Pregunta lo que quieras. ComunIA.",
+    "cta": "Suscríbete · comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "DUDAS",
+  "lineas": [
+   "Vale, pero…",
+   "*¿y si…?*"
+  ]
+ }
+}

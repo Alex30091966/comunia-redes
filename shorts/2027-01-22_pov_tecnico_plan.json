@@ -1,0 +1,148 @@
+{
+ "estilo": "editorial",
+ "acento": "#60A5FA",
+ "acento2": "#34D399",
+ "escenas": [
+  {
+   "dur": 4.6,
+   "kicker": "Contado por el técnico",
+   "titulo": "«Soy el / *fontanero. / Me avisó la IA.»*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Aigües Puig",
+    "texto": "Aviso de avería · Aragó 214",
+    "color": "ambar"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Antes",
+   "titulo": "«Me llegaba / *a medias.»*",
+   "ui": {
+    "tipo": "tachado",
+    "antes": "Un aviso sin dirección ni planta",
+    "despues": "El aviso con todo lo que hace falta"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Ahora",
+   "titulo": "El vecino / *ya lo contó.*",
+   "ui": {
+    "tipo": "chat",
+    "cabecera": "Vecino · bajos",
+    "mensajes": [
+     {
+      "de": "vecino",
+      "texto": "Sale agua en el cuarto de contadores"
+     },
+     {
+      "de": "agente",
+      "texto": "¿Es en la zona común o en tu casa?"
+     },
+     {
+      "de": "vecino",
+      "texto": "En la zona común, en el portal"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Y me llaman",
+   "titulo": "«A mí, / *porque es lo mío.»*",
+   "ui": {
+    "tipo": "flujo",
+    "nodos": [
+     "Vecino",
+     "ComunIA",
+     "Fontanero"
+    ],
+    "llamada": "Llamando a Aigües Puig…",
+    "hecho": "Empresa avisada"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Por qué yo",
+   "titulo": "Proveedores / *por oficio.*",
+   "ui": {
+    "tipo": "lista",
+    "titulo": "Proveedores · Aragó 214",
+    "items": [
+     "Fontanería · Aigües Puig",
+     "Electricidad · Llum Garcia",
+     "Ascensores · Elevant"
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Si es en un piso",
+   "titulo": "«Ni me / *llaman.»*",
+   "ui": {
+    "tipo": "mito",
+    "mito": "Te llamarán por cualquier gotera",
+    "realidad": "Si es dentro de casa, va al seguro del vecino"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Al administrador",
+   "titulo": "Le sale / *el aviso.*",
+   "ui": {
+    "tipo": "semaforo",
+    "titulo": "Averías",
+    "filas": [
+     {
+      "texto": "Fuga cuarto contadores",
+      "estado": "ambar",
+      "cuando": "Empresa avisada"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Arreglado",
+   "titulo": "Y pasa / *a verde.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Averías · Aragó 214",
+    "filas": [
+     {
+      "texto": "Fuga cuarto contadores",
+      "estado": "verde",
+      "etiqueta": "Resuelta"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "El técnico",
+   "titulo": "«Así da gusto / *trabajar.»*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Aigües Puig",
+    "texto": "Trabajo terminado",
+    "color": "verde"
+   }
+  },
+  {
+   "dur": 5.0,
+   "outro": {
+    "tagline": "Avisos claros para todos. ComunIA.",
+    "cta": "Suscríbete · comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "EL TÉCNICO",
+  "lineas": [
+   "Me avisó",
+   "*la IA*"
+  ]
+ }
+}

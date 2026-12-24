@@ -1,0 +1,202 @@
+{
+ "estilo": "vidrio",
+ "acento": "#38BDF8",
+ "acento2": "#6366F1",
+ "escenas": [
+  {
+   "dur": 4.6,
+   "kicker": "Administradores de fincas",
+   "titulo": "Tu despacho / *en 45 / segundos.*",
+   "ui": {
+    "tipo": "lista",
+    "titulo": "Lo que vas a ver",
+    "items": [
+     "Resumen",
+     "Comunidades",
+     "Vecinos",
+     "Averías",
+     "Asambleas",
+     "Asistente"
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "1 · Resumen",
+   "titulo": "Todo, / *de un vistazo.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Hoy en el despacho",
+    "filas": [
+     {
+      "texto": "Comunidades",
+      "estado": "verde",
+      "etiqueta": "Al día"
+     },
+     {
+      "texto": "Averías pendientes",
+      "estado": "rojo",
+      "etiqueta": "2 nuevas"
+     },
+     {
+      "texto": "Vecinos",
+      "estado": "verde",
+      "etiqueta": "Buscador"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "2 · Comunidades",
+   "titulo": "Cada edificio, / *su ficha.*",
+   "ui": {
+    "tipo": "ficha",
+    "nombre": "Comunidad Aragó 214",
+    "direccion": "Carrer d'Aragó 214, Barcelona",
+    "pestanas": [
+     "Datos",
+     "Edificio",
+     "Seguro",
+     "Documentos"
+    ],
+    "filas": [
+     {
+      "k": "Presidenta",
+      "v": "Marta Soler"
+     },
+     {
+      "k": "Ascensor",
+      "v": "Sí"
+     },
+     {
+      "k": "Seguro",
+      "v": "Vigente"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "3 · Vecinos",
+   "titulo": "Quién debe, / *en rojo.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Vecinos · Aragó 214",
+    "filas": [
+     {
+      "texto": "Núria · 2º 1ª",
+      "estado": "rojo",
+      "etiqueta": "Debe"
+     },
+     {
+      "texto": "Jordi · 1º 1ª",
+      "estado": "verde",
+      "etiqueta": "Al corriente"
+     },
+     {
+      "texto": "Pau · 4º 2ª",
+      "estado": "verde",
+      "etiqueta": "Al corriente"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "4 · Proveedores",
+   "titulo": "El que toca, / *por oficio.*",
+   "ui": {
+    "tipo": "lista",
+    "titulo": "Proveedores",
+    "items": [
+     "Fontanería · Aigües Puig",
+     "Electricidad · Llum Garcia",
+     "Ascensores · Elevant",
+     "Cerrajería · Claus 24h"
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "5 · Averías",
+   "titulo": "Se avisan / *solas.*",
+   "ui": {
+    "tipo": "flujo",
+    "nodos": [
+     "Vecino",
+     "ComunIA",
+     "Fontanero"
+    ],
+    "llamada": "Llamando a Aigües Puig…",
+    "hecho": "Empresa avisada"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "6 · Asambleas",
+   "titulo": "La mayoría, / *calculada.*",
+   "ui": {
+    "tipo": "votacion",
+    "pregunta": "¿Pintar la escalera?",
+    "opciones": [
+     {
+      "texto": "A favor",
+      "pct": 64
+     },
+     {
+      "texto": "En contra",
+      "pct": 36
+     }
+    ],
+    "mayoria": 50,
+    "resultado": "Aprobado"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "7 · Agenda",
+   "titulo": "Citas y tareas, / *en su sitio.*",
+   "ui": {
+    "tipo": "calendario",
+    "dia": "Martes 12 ene",
+    "eventos": [
+     {
+      "hora": "10:00",
+      "texto": "Visita del ascensorista"
+     },
+     {
+      "hora": "18:30",
+      "texto": "Junta Aragó 214"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "8 · Asistente",
+   "titulo": "Pide. / *Confirma.*",
+   "ui": {
+    "tipo": "confirmar",
+    "peticion": "Apúntame la junta del martes",
+    "accion": "Crear cita en la agenda",
+    "detalle": "Martes 12 · 18:30"
+   }
+  },
+  {
+   "dur": 5.0,
+   "outro": {
+    "tagline": "Todo tu despacho, en un panel. ComunIA.",
+    "cta": "Suscríbete · comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "ADMINISTRADORES",
+  "lineas": [
+   "Tu despacho",
+   "*en 45 segundos*"
+  ]
+ }
+}

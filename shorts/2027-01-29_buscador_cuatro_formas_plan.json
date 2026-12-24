@@ -1,0 +1,142 @@
+{
+ "estilo": "partido",
+ "acento": "#FACC15",
+ "acento2": "#22D3EE",
+ "escenas": [
+  {
+   "dur": 4.6,
+   "kicker": "Buscador de vecinos",
+   "titulo": "Cuatro formas / *de encontrar / a cualquiera.*",
+   "ui": {
+    "tipo": "lista",
+    "titulo": "Busca por",
+    "items": [
+     "Nombre",
+     "Teléfono",
+     "Email",
+     "DNI"
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "1 · Por nombre",
+   "titulo": "Solo / *el nombre.*",
+   "ui": {
+    "tipo": "busqueda",
+    "consulta": "Joan Ribas",
+    "nombre": "Joan Ribas",
+    "detalle": "Balmes 45 · 2º 1ª",
+    "estado": "verde"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "2 · Por teléfono",
+   "titulo": "Un número / *que no tienes.*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Llamada entrante",
+    "texto": "655 21 … · Número desconocido",
+    "color": "ambar"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Lo buscas",
+   "titulo": "Y ya sabes / *quién es.*",
+   "ui": {
+    "tipo": "busqueda",
+    "consulta": "655 21…",
+    "nombre": "Elena Font",
+    "detalle": "Muntaner 12 · 3º 2ª",
+    "estado": "rojo"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Y además",
+   "titulo": "Ves / *si debe algo.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Elena Font",
+    "filas": [
+     {
+      "texto": "Noviembre",
+      "estado": "verde",
+      "etiqueta": "Pagado"
+     },
+     {
+      "texto": "Diciembre",
+      "estado": "rojo",
+      "etiqueta": "Pendiente"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "3 · Por email",
+   "titulo": "Un correo / *sin firma.*",
+   "ui": {
+    "tipo": "email",
+    "de": "pere.mas@…",
+    "asunto": "Consulta sobre la derrama",
+    "lineas": [
+     "Buenos días",
+     "¿Cuándo se paga?",
+     "Gracias"
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Lo buscas",
+   "titulo": "Es el / *del 1º 1ª.*",
+   "ui": {
+    "tipo": "busqueda",
+    "consulta": "pere.mas@…",
+    "nombre": "Pere Mas",
+    "detalle": "Còrsega 88 · 1º 1ª",
+    "estado": "verde"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "4 · Por DNI",
+   "titulo": "Para / *ir a lo seguro.*",
+   "ui": {
+    "tipo": "busqueda",
+    "consulta": "4712…",
+    "nombre": "Rosa Puig",
+    "detalle": "Provença 301 · 5º 1ª",
+    "estado": "verde"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Resultado",
+   "titulo": "Cero / *agendas de papel.*",
+   "ui": {
+    "tipo": "tachado",
+    "antes": "Buscar en hojas y móviles",
+    "despues": "Un buscador para todo"
+   }
+  },
+  {
+   "dur": 5.0,
+   "outro": {
+    "tagline": "Todos tus vecinos, a un buscador. ComunIA.",
+    "cta": "Suscríbete · comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "BUSCADOR",
+  "lineas": [
+   "Cuatro formas",
+   "*de encontrarlo*"
+  ]
+ }
+}

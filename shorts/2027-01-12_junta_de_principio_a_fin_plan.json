@@ -1,0 +1,154 @@
+{
+ "estilo": "partido",
+ "acento": "#A78BFA",
+ "acento2": "#F472B6",
+ "escenas": [
+  {
+   "dur": 4.6,
+   "kicker": "Asambleas",
+   "titulo": "Una junta, / *de principio / a fin.*",
+   "ui": {
+    "tipo": "pasos",
+    "pasos": [
+     "Convocatoria",
+     "Votación",
+     "Firma",
+     "Acta",
+     "Envío"
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "1 · Convocatoria",
+   "titulo": "Con su / *orden del día.*",
+   "ui": {
+    "tipo": "documento",
+    "titulo": "Convocatoria · Junta ordinaria",
+    "lineas": [
+     "1. Cuentas de 2026",
+     "2. Presupuesto de 2027",
+     "3. Ruegos y preguntas"
+    ],
+    "sello": "Lista"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "2 · Envío",
+   "titulo": "Sale / *desde el panel.*",
+   "ui": {
+    "tipo": "email",
+    "de": "Administración Aragó 214",
+    "asunto": "Convocatoria junta ordinaria",
+    "lineas": [
+     "Jueves 21 de enero, 19:00",
+     "Orden del día adjunto",
+     "Convocatoria en PDF"
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "3 · Agenda",
+   "titulo": "La junta, / *en tu calendario.*",
+   "ui": {
+    "tipo": "calendario",
+    "dia": "Jueves 21 ene",
+    "eventos": [
+     {
+      "hora": "18:30",
+      "texto": "Preparar documentación"
+     },
+     {
+      "hora": "19:00",
+      "texto": "Junta Aragó 214"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "4 · Votación",
+   "titulo": "La mayoría, / *sin calculadora.*",
+   "ui": {
+    "tipo": "votacion",
+    "pregunta": "¿Presupuesto de 2027?",
+    "opciones": [
+     {
+      "texto": "A favor",
+      "pct": 68
+     },
+     {
+      "texto": "En contra",
+      "pct": 32
+     }
+    ],
+    "mayoria": 50,
+    "resultado": "Aprobado"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Si no llega",
+   "titulo": "Te avisa / *al momento.*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Votación",
+    "texto": "No se alcanza la mayoría",
+    "color": "ambar"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "5 · Firma",
+   "titulo": "En la tablet, / *sin papel.*",
+   "ui": {
+    "tipo": "firma",
+    "nombre": "Presidente",
+    "texto": "Firma en la tablet"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "6 · Acta",
+   "titulo": "El PDF, / *automático.*",
+   "ui": {
+    "tipo": "documento",
+    "titulo": "Acta · Junta ordinaria",
+    "lineas": [
+     "Asistentes",
+     "Acuerdos y votaciones",
+     "Firmas"
+    ],
+    "sello": "PDF"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "7 · A los vecinos",
+   "titulo": "El acta, / *enviada.*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Acta enviada",
+    "texto": "Junta ordinaria · Aragó 214",
+    "color": "verde"
+   }
+  },
+  {
+   "dur": 5.0,
+   "outro": {
+    "tagline": "Juntas sin papeleo. Con ComunIA.",
+    "cta": "Suscríbete · comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "ASAMBLEAS",
+  "lineas": [
+   "Una junta,",
+   "*de principio a fin*"
+  ]
+ }
+}

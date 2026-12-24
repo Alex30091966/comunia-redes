@@ -1,0 +1,154 @@
+{
+ "estilo": "cine",
+ "acento": "#2DD4BF",
+ "acento2": "#A3E635",
+ "escenas": [
+  {
+   "dur": 4.6,
+   "kicker": "Te escriben",
+   "titulo": "«Vendo el piso. / *Necesito / el certificado.»*",
+   "ui": {
+    "tipo": "email",
+    "de": "Clara Vidal · 4º 1ª",
+    "asunto": "Certificado para la venta",
+    "lineas": [
+     "Vendo el piso",
+     "La notaría me pide el certificado",
+     "¿Me lo puedes enviar hoy?"
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Antes",
+   "titulo": "Buscar, / *redactar, firmar.*",
+   "ui": {
+    "tipo": "tachado",
+    "antes": "Redactarlo a mano en Word",
+    "despues": "Certificado en PDF, un clic"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Paso 1",
+   "titulo": "La encuentras / *al momento.*",
+   "ui": {
+    "tipo": "busqueda",
+    "consulta": "Clara Vidal",
+    "nombre": "Clara Vidal",
+    "detalle": "Provença 301 · 4º 1ª",
+    "estado": "verde"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Paso 2",
+   "titulo": "¿Debe algo? / *Lo ves.*",
+   "ui": {
+    "tipo": "estados",
+    "titulo": "Recibos · Clara Vidal",
+    "filas": [
+     {
+      "texto": "Octubre",
+      "estado": "verde",
+      "etiqueta": "Pagado"
+     },
+     {
+      "texto": "Noviembre",
+      "estado": "verde",
+      "etiqueta": "Pagado"
+     },
+     {
+      "texto": "Diciembre",
+      "estado": "verde",
+      "etiqueta": "Pagado"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Paso 3",
+   "titulo": "Certificado, / *un clic.*",
+   "ui": {
+    "tipo": "documento",
+    "titulo": "Certificado · Al corriente de pago",
+    "lineas": [
+     "Clara Vidal · 4º 1ª",
+     "Comunidad Provença 301",
+     "Sin deudas pendientes"
+    ],
+    "sello": "PDF"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Y si debe",
+   "titulo": "También / *el de deuda.*",
+   "ui": {
+    "tipo": "documento",
+    "titulo": "Certificado · Deuda",
+    "lineas": [
+     "Vecino y vivienda",
+     "Recibos pendientes",
+     "Importe total"
+    ],
+    "sello": "PDF"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Paso 4",
+   "titulo": "Se lo envías / *en el día.*",
+   "ui": {
+    "tipo": "email",
+    "de": "Administración Provença 301",
+    "asunto": "Su certificado de pago",
+    "lineas": [
+     "Adjunto el certificado",
+     "Para la notaría",
+     "Un saludo"
+    ]
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Resumen",
+   "titulo": "Tres pasos. / *Sin Word.*",
+   "ui": {
+    "tipo": "pasos",
+    "pasos": [
+     "Buscar a la vecina",
+     "Ver sus recibos",
+     "Sacar el PDF"
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Ella",
+   "titulo": "Firma / *tranquila.*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Certificado enviado",
+    "texto": "Clara Vidal · 4º 1ª",
+    "color": "verde"
+   }
+  },
+  {
+   "dur": 5.0,
+   "outro": {
+    "tagline": "Certificados en un clic. ComunIA.",
+    "cta": "Suscríbete · comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "CERTIFICADOS",
+  "lineas": [
+   "¿Vende el piso?",
+   "*Certificado ya*"
+  ]
+ }
+}

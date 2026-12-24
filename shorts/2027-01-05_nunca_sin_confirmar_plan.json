@@ -1,0 +1,134 @@
+{
+ "estilo": "editorial",
+ "acento": "#FBBF24",
+ "acento2": "#FB7185",
+ "escenas": [
+  {
+   "dur": 4.6,
+   "kicker": "La pregunta de siempre",
+   "titulo": "¿Y si la IA / *hace algo / sin avisar?*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "Asistente",
+    "texto": "Esperando tu confirmación",
+    "color": "ambar"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Mito",
+   "titulo": "«La IA / *decide por ti.»*",
+   "ui": {
+    "tipo": "mito",
+    "mito": "La IA hace las cosas sola",
+    "realidad": "Enseña lo que va a hacer y espera"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Ejemplo 1",
+   "titulo": "Le pides / *una reunión.*",
+   "ui": {
+    "tipo": "chat",
+    "cabecera": "Asistente",
+    "mensajes": [
+     {
+      "de": "vecino",
+      "texto": "Apunta reunión con el presidente el jueves a las 17:00"
+     },
+     {
+      "de": "agente",
+      "texto": "Esto es lo que voy a apuntar. ¿Confirmo?"
+     }
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Tú decides",
+   "titulo": "Nada entra / *sin tu clic.*",
+   "ui": {
+    "tipo": "confirmar",
+    "peticion": "Reunión con el presidente",
+    "accion": "Crear cita en la agenda",
+    "detalle": "Jueves 7 · 17:00"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Ejemplo 2",
+   "titulo": "Una factura / *con el clip.*",
+   "ui": {
+    "tipo": "documento",
+    "titulo": "Factura · Fontanería",
+    "lineas": [
+     "Es una factura de fontanería",
+     "Comunidad: Aragó 214",
+     "Te propone: Documentos"
+    ],
+    "sello": "¿Guardar?"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Y otra vez",
+   "titulo": "Te pregunta / *dónde la guarda.*",
+   "ui": {
+    "tipo": "confirmar",
+    "peticion": "Guardar factura de fontanería",
+    "accion": "Guardar en Documentos",
+    "detalle": "Comunidad Aragó 214"
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Antes",
+   "titulo": "Fiarte / *a ciegas.*",
+   "ui": {
+    "tipo": "tachado",
+    "antes": "Cruzar los dedos",
+    "despues": "Ver y confirmar"
+   }
+  },
+  {
+   "dur": 5.0,
+   "kicker": "Siempre",
+   "titulo": "Primero / *te lo enseña.*",
+   "ui": {
+    "tipo": "pasos",
+    "pasos": [
+     "Le pides algo",
+     "Te enseña lo que va a hacer",
+     "Pulsas Confirmar",
+     "Y entonces lo hace"
+    ]
+   }
+  },
+  {
+   "dur": 4.8,
+   "kicker": "Resultado",
+   "titulo": "Tú mandas. / *Siempre.*",
+   "ui": {
+    "tipo": "toast",
+    "titulo": "ComunIA",
+    "texto": "Hecho, después de confirmar",
+    "color": "verde"
+   }
+  },
+  {
+   "dur": 5.0,
+   "outro": {
+    "tagline": "La IA que pregunta antes. ComunIA.",
+    "cta": "Suscríbete · comunia.cat"
+   }
+  }
+ ],
+ "portada": {
+  "media": "",
+  "kicker": "ASISTENTE",
+  "lineas": [
+   "Nunca hace nada",
+   "*sin tu clic*"
+  ]
+ }
+}
