@@ -2497,7 +2497,18 @@
     "portada": "reels/2027-01-01_anio_nuevo_anoche_portada.png",
     "plan": "reels/2027-01-01_anio_nuevo_anoche_plan.json"
    },
-   "aprobado": false
+   "aprobado": false,
+   "metricool": {
+    "id": 484506596,
+    "uuid": "-4058841830045496148",
+    "programado": "2027-01-01T10:30 Europe/Madrid",
+    "redes": [
+     "instagram",
+     "facebook"
+    ],
+    "draft": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=-4058841830045496148"
+   }
   },
   {
    "fecha": "2027-01-05",
@@ -2517,7 +2528,18 @@
     "portada": "reels/2027-01-05_cuesta_enero_recibos_portada.png",
     "plan": "reels/2027-01-05_cuesta_enero_recibos_plan.json"
    },
-   "aprobado": false
+   "aprobado": false,
+   "metricool": {
+    "id": 484507009,
+    "uuid": "1921638771269386283",
+    "programado": "2027-01-05T10:30 Europe/Madrid",
+    "redes": [
+     "instagram",
+     "facebook"
+    ],
+    "draft": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=1921638771269386283"
+   }
   },
   {
    "fecha": "2027-01-08",
@@ -2537,7 +2559,18 @@
     "portada": "reels/2027-01-08_vuelta_despacho_asistente_portada.png",
     "plan": "reels/2027-01-08_vuelta_despacho_asistente_plan.json"
    },
-   "aprobado": false
+   "aprobado": false,
+   "metricool": {
+    "id": 484507036,
+    "uuid": "6795888953353912607",
+    "programado": "2027-01-08T10:30 Europe/Madrid",
+    "redes": [
+     "instagram",
+     "facebook"
+    ],
+    "draft": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=6795888953353912607"
+   }
   },
   {
    "fecha": "2027-01-12",
@@ -2557,7 +2590,18 @@
     "portada": "reels/2027-01-12_helada_tuberia_portada.png",
     "plan": "reels/2027-01-12_helada_tuberia_plan.json"
    },
-   "aprobado": false
+   "aprobado": false,
+   "metricool": {
+    "id": 484507066,
+    "uuid": "-4716520854802578029",
+    "programado": "2027-01-12T10:30 Europe/Madrid",
+    "redes": [
+     "instagram",
+     "facebook"
+    ],
+    "draft": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=-4716520854802578029"
+   }
   },
   {
    "fecha": "2027-01-15",
@@ -2577,7 +2621,18 @@
     "portada": "reels/2027-01-15_derrama_mayoria_portada.png",
     "plan": "reels/2027-01-15_derrama_mayoria_plan.json"
    },
-   "aprobado": false
+   "aprobado": false,
+   "metricool": {
+    "id": 484507100,
+    "uuid": "-3626635734808903539",
+    "programado": "2027-01-15T10:30 Europe/Madrid",
+    "redes": [
+     "instagram",
+     "facebook"
+    ],
+    "draft": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=-3626635734808903539"
+   }
   },
   {
    "fecha": "2027-01-19",
@@ -2597,7 +2652,18 @@
     "portada": "reels/2027-01-19_cartera_nueva_excel_portada.png",
     "plan": "reels/2027-01-19_cartera_nueva_excel_plan.json"
    },
-   "aprobado": false
+   "aprobado": false,
+   "metricool": {
+    "id": 484507551,
+    "uuid": "7344014754561936717",
+    "programado": "2027-01-19T10:30 Europe/Madrid",
+    "redes": [
+     "instagram",
+     "facebook"
+    ],
+    "draft": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=7344014754561936717"
+   }
   },
   {
    "fecha": "2027-01-22",
@@ -2617,7 +2683,18 @@
     "portada": "reels/2027-01-22_poliza_enero_portada.png",
     "plan": "reels/2027-01-22_poliza_enero_plan.json"
    },
-   "aprobado": false
+   "aprobado": false,
+   "metricool": {
+    "id": 484507585,
+    "uuid": "-708725509313771048",
+    "programado": "2027-01-22T10:30 Europe/Madrid",
+    "redes": [
+     "instagram",
+     "facebook"
+    ],
+    "draft": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=-708725509313771048"
+   }
   },
   {
    "fecha": "2027-01-26",
@@ -2637,7 +2714,18 @@
     "portada": "reels/2027-01-26_mi_cuenta_portada.png",
     "plan": "reels/2027-01-26_mi_cuenta_plan.json"
    },
-   "aprobado": false
+   "aprobado": false,
+   "metricool": {
+    "id": 484507618,
+    "uuid": "1539085810289165559",
+    "programado": "2027-01-26T10:30 Europe/Madrid",
+    "redes": [
+     "instagram",
+     "facebook"
+    ],
+    "draft": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=1539085810289165559"
+   }
   },
   {
    "fecha": "2027-01-29",
@@ -2657,7 +2745,18 @@
     "portada": "reels/2027-01-29_semana_administrador_portada.png",
     "plan": "reels/2027-01-29_semana_administrador_plan.json"
    },
-   "aprobado": false
+   "aprobado": false,
+   "metricool": {
+    "id": 484507646,
+    "uuid": "6140167607856745531",
+    "programado": "2027-01-29T10:30 Europe/Madrid",
+    "redes": [
+     "instagram",
+     "facebook"
+    ],
+    "draft": true,
+    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=6140167607856745531"
+   }
   }
  ],
  "nota_registro": "Registro unificado el 2026-11-30 con las entradas de todas las ramas claude/project-thread-*."
