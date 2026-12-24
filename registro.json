@@ -2230,6 +2230,26 @@
    "metricool_id": 482817814,
    "uuid": "3971629732322297999",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=3971629732322297999"
+  },
+  {
+   "fecha": "2026-12-25",
+   "tipo": "post",
+   "tema": "Mi cuenta: contraseña, email de recuperación y resumen diario por email",
+   "angulo": "¿sabías que…?",
+   "colores": "frambuesa/menta",
+   "gancho": "¿La contraseña, entre turrones?",
+   "pexels_ids": [],
+   "sha256": "e05ac01bb76325e4828c096bc89927c9b8c3dc4bb71442c3d5cedae169a4409b",
+   "rutas": [
+    "posts/2026-12-25_contrasena_turrones.png",
+    "posts/2026-12-25_contrasena_turrones.html"
+   ],
+   "hora": "18:00",
+   "aprobado": false,
+   "draft": true,
+   "metricool_id": 484536376,
+   "uuid": "1805969703467828204",
+   "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=1805969703467828204"
   }
  ],
  "nota_registro": "Registro unificado el 2026-11-30 con las entradas de todas las ramas claude/project-thread-*."
