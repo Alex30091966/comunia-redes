@@ -2250,6 +2250,23 @@
    "metricool_id": 484537466,
    "uuid": "1805969703467828204",
    "plannerUrl": "https://app.metricool.com/planner/calendar?blogId=7379441&openWithPostUuid=1805969703467828204"
+  },
+  {
+   "fecha": "2026-12-26",
+   "tipo": "post",
+   "tema": "Vecinos y morosos: certificados de deuda o de estar al corriente en PDF con un clic",
+   "angulo": "error común",
+   "colores": "cobalto/coral",
+   "gancho": "¿El certificado de deuda? No lo hagas a mano.",
+   "pexels_ids": [],
+   "sha256": "39814711920fcceddc5622ad45aab7232026767d480e17e8b3ba55c96af510a1",
+   "rutas": [
+    "posts/2026-12-26_certificado_sin_word.png",
+    "posts/2026-12-26_certificado_sin_word.html"
+   ],
+   "hora": "18:00",
+   "aprobado": false,
+   "draft": true
   }
  ],
  "nota_registro": "Registro unificado el 2026-11-30 con las entradas de todas las ramas claude/project-thread-*."

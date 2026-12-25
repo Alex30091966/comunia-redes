@@ -1,0 +1,82 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+@font-face{font-family:SG;src:url(../plantilla/public/space-grotesk-latin-700-normal.woff2);font-weight:700}
+@font-face{font-family:In;src:url(../plantilla/public/inter-latin-600-normal.woff2);font-weight:600}
+@font-face{font-family:In;src:url(../plantilla/public/inter-latin-800-normal.woff2);font-weight:800}
+:root{--a:#60A5FA;--b:#FF7A6B}
+*{margin:0;padding:0;box-sizing:border-box}
+body{width:1080px;height:1350px;overflow:hidden;background:#0A0D1A;font-family:In;color:#fff;position:relative}
+.o1{position:absolute;width:900px;height:900px;border-radius:50%;right:-300px;top:-260px;background:radial-gradient(circle,rgba(96,165,250,.28),transparent 65%);filter:blur(30px)}
+.o2{position:absolute;width:1000px;height:1000px;border-radius:50%;left:-420px;top:220px;background:radial-gradient(circle,rgba(255,122,107,.22),transparent 65%);filter:blur(30px)}
+.o3{position:absolute;width:800px;height:800px;border-radius:50%;right:60px;bottom:-520px;background:radial-gradient(circle,rgba(96,165,250,.12),transparent 65%);filter:blur(40px)}
+.grid{position:absolute;inset:0;background-image:linear-gradient(rgba(255,255,255,.04) 1.5px,transparent 1.5px),linear-gradient(90deg,rgba(255,255,255,.04) 1.5px,transparent 1.5px);background-size:72px 72px;mask-image:linear-gradient(180deg,#000 0%,rgba(0,0,0,.4) 55%,transparent 75%)}
+.grain{position:absolute;inset:0;background:url(../plantilla/public/grano1.png);opacity:.18;mix-blend-mode:overlay}
+.fade{position:absolute;inset:0;background:linear-gradient(180deg,transparent 0%,transparent 45%,rgba(10,13,26,.9) 63%,#0A0D1A 100%)}
+.top{position:absolute;top:64px;left:72px;right:72px;display:flex;justify-content:space-between;align-items:center}
+.logo{font-family:SG;font-size:44px;letter-spacing:-1px}
+.logo b{background:linear-gradient(92deg,var(--a),var(--b));-webkit-background-clip:text;color:transparent}
+.pill{font-size:21px;letter-spacing:4px;text-transform:uppercase;padding:12px 22px;border-radius:999px;background:rgba(16,20,40,.55);border:1.5px solid rgba(255,255,255,.18);backdrop-filter:blur(18px)}
+.card{position:absolute;top:215px;left:72px;right:72px;padding:24px 30px 26px;border-radius:34px;background:rgba(16,20,40,.6);border:1.5px solid rgba(255,255,255,.14);backdrop-filter:blur(22px) saturate(140%);box-shadow:0 30px 80px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.12)}
+.st{display:flex;gap:20px;align-items:flex-start;padding:14px 0}
+.st+.st{border-top:1.5px solid rgba(255,255,255,.08)}
+.n{flex:none;width:48px;height:48px;border-radius:50%;display:grid;place-items:center;font-family:SG;font-size:26px;background:linear-gradient(135deg,var(--a),var(--b))}
+.st small{display:block;font-size:19px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:8px}
+.bub{font-size:27px;font-weight:600;line-height:1.35;padding:14px 20px;border-radius:20px;background:rgba(255,255,255,.09);border:1.5px solid rgba(255,255,255,.12);border-bottom-left-radius:8px}
+.prop{font-size:26px;font-weight:600;line-height:1.4;padding:14px 20px;border-radius:20px;background:linear-gradient(135deg,rgba(96,165,250,.18),rgba(255,122,107,.16));border:1.5px solid rgba(96,165,250,.45);display:flex;justify-content:space-between;align-items:center;gap:16px}
+.btn{font-size:22px;font-weight:800;padding:10px 18px;border-radius:14px;background:#fff;color:#0B1430;white-space:nowrap}
+.cal{display:flex;gap:16px;align-items:center;font-size:26px;font-weight:600;padding:12px 18px;border-radius:18px;background:rgba(255,255,255,.06);border:1.5px solid rgba(255,255,255,.12);border-left:6px solid var(--a)}
+.cal b{font-family:SG;font-size:28px;color:#FECDD3}
+.txt{position:absolute;left:72px;right:72px;bottom:150px}
+h1{font-family:SG;font-size:96px;line-height:1;letter-spacing:-3px;text-shadow:0 6px 30px rgba(0,0,0,.45)}
+h1 i{font-style:normal;background:linear-gradient(92deg,var(--a),var(--b));-webkit-background-clip:text;color:transparent}
+.sub{font-size:30px;line-height:1.4;color:rgba(255,255,255,.8);margin-top:26px;max-width:930px}
+.foot{position:absolute;left:72px;right:72px;bottom:64px;display:flex;justify-content:space-between;font-size:22px;color:rgba(255,255,255,.55);border-top:1.5px solid rgba(255,255,255,.12);padding-top:22px}
+
+.cols{display:grid;grid-template-columns:1fr 1.35fr;gap:22px}
+.col h3{font-size:19px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:14px}
+.old{font-size:25px;font-weight:600;line-height:1.3;padding:12px 16px;border-radius:16px;background:rgba(255,255,255,.05);border:1.5px dashed rgba(255,255,255,.18);color:rgba(255,255,255,.55);margin-bottom:12px}
+.old s{text-decoration-color:rgba(255,120,120,.8);text-decoration-thickness:3px}
+.row{display:flex;justify-content:space-between;align-items:center;gap:12px;font-size:24px;font-weight:600;padding:13px 16px;border-radius:16px;background:rgba(255,255,255,.07);border:1.5px solid rgba(255,255,255,.12);margin-bottom:12px}
+.tag{font-size:19px;font-weight:800;padding:7px 12px;border-radius:12px;white-space:nowrap}
+.g{background:rgba(34,197,94,.2);color:#86EFAC;border:1.5px solid rgba(34,197,94,.5)}
+.y{background:rgba(234,179,8,.2);color:#FDE047;border:1.5px solid rgba(234,179,8,.5)}
+.r{background:rgba(239,68,68,.2);color:#FCA5A5;border:1.5px solid rgba(239,68,68,.5)}
+
+.ttl{display:flex;justify-content:space-between;align-items:center;padding:6px 0 18px;border-bottom:1.5px solid rgba(255,255,255,.08)}
+.ttl b{font-family:SG;font-size:34px}
+.ttl span{font-size:20px;color:rgba(255,255,255,.5);letter-spacing:2px;text-transform:uppercase;font-weight:800}
+.f{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:18px 0}
+.f+.f{border-top:1.5px solid rgba(255,255,255,.08)}
+.f small{display:block;font-size:18px;font-weight:800;letter-spacing:2px;text-transform:uppercase;color:rgba(255,255,255,.5);margin-bottom:8px}
+.f p{font-size:28px;font-weight:600}
+.hl{border-radius:22px;padding:18px 20px;margin:4px -10px;background:linear-gradient(135deg,rgba(96,165,250,.16),rgba(255,122,107,.14));border:1.5px solid rgba(96,165,250,.45)!important}
+.bt{font-size:22px;font-weight:800;padding:10px 18px;border-radius:14px;background:rgba(255,255,255,.1);border:1.5px solid rgba(255,255,255,.2);white-space:nowrap}
+.ok{font-size:21px;font-weight:800;padding:9px 14px;border-radius:12px;background:rgba(34,197,94,.2);color:#86EFAC;border:1.5px solid rgba(34,197,94,.5);white-space:nowrap}
+
+.pdf{display:flex;align-items:center;gap:10px;font-size:21px;font-weight:800;padding:9px 14px;border-radius:12px;background:#fff;color:#0B1430;white-space:nowrap}
+.pdf em{font-style:normal;font-size:16px;padding:3px 7px;border-radius:6px;background:linear-gradient(135deg,var(--a),var(--b));color:#fff}
+.done{margin-top:6px;font-size:23px;font-weight:600;padding:12px 16px;border-radius:16px;background:linear-gradient(135deg,rgba(96,165,250,.18),rgba(255,122,107,.16));border:1.5px solid rgba(96,165,250,.45)}
+</style></head><body>
+<div class="o1"></div><div class="o2"></div><div class="o3"></div><div class="grid"></div><div class="grain"></div><div class="fade"></div>
+<div class="top"><div class="logo">Comun<b>IA</b></div><div class="pill">Error común</div></div>
+<div class="card">
+ <div class="cols">
+  <div class="col"><h3>A mano</h3>
+   <div class="old"><s>Abrir un Word</s></div>
+   <div class="old"><s>Copiar lo que debe</s></div>
+   <div class="old"><s>Buscar los recibos</s></div>
+   <div class="old"><s>Firmar y escanear</s></div>
+  </div>
+  <div class="col"><h3>En ComunIA</h3>
+   <div class="row"><span>3º B</span><span class="tag r">Debe</span></div>
+   <div class="row"><span>Certificado de deuda</span><span class="pdf"><em>PDF</em>Un clic</span></div>
+   <div class="row"><span>1º A</span><span class="tag g">Al corriente</span></div>
+   <div class="row"><span>Certificado al corriente</span><span class="pdf"><em>PDF</em>Un clic</span></div>
+  </div>
+ </div>
+</div>
+<div class="txt">
+ <h1>¿El certificado<br>de deuda?<br><i>No lo hagas a mano.</i></h1>
+ <div class="sub">En Vecinos y morosos sacas el certificado de deuda, o el de estar al corriente, en PDF con un clic.</div>
+</div>
+<div class="foot"><span>Vecinos y morosos · ComunIA</span><span>@comunia.cat</span></div>
+</body></html>
